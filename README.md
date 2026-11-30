@@ -128,9 +128,9 @@ Carrera de Ingeniería de Software<br><br><br>
 
 - **URL del Repositorio de Documentación:** [https://github.com/AstroBusTeam/SecurityBus-730-AW](https://github.com/AstroBusTeam/SecurityBus-730-AW)
 - **URL del Repositorio de la Landing Page:** [https://github.com/AstroBusTeam/SecurityBus-landing-page-aw](https://github.com/AstroBusTeam/SecurityBus-landing-page-aw)
-- **Video Exposición AV1:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQBWWYW0HLvAR7IsSWMGshO4AY5_1aChVVogH80qgJEEdPw](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQBWWYW0HLvAR7IsSWMGshO4AY5_1aChVVogH80qgJEEdPw)
-- **Video Exposición TB1:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQCvxQWq90fWRIhlgpWOinmpAcg8GUGx2Qat4fDj3RE3LS4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQCvxQWq90fWRIhlgpWOinmpAcg8GUGx2Qat4fDj3RE3LS4)
-* **Video Exposición AV2:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQBa_Czfy7qkQ53j7oazM1cMAWQEZ7DQv0C4S-Iu3fzxI1Y](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQBa_Czfy7qkQ53j7oazM1cMAWQEZ7DQv0C4S-Iu3fzxI1Y)
+- **Video Exposición AV1:** [https://youtu.be/NsPdTsHTe4Q]
+- **Video Exposición TB1:** [https://youtu.be/Wu_wtJqtCWE]
+* **Video Exposición AV2:** [https://youtu.be/U0x57POIsGQ]
 * **URL del Repositorio del Frontend:** [https://github.com/AstroBusTeam/AstroBusTeam-FrontEnd](https://github.com/AstroBusTeam/AstroBusTeam-FrontEnd)
 * **URL del Repositorio del Backend:** [https://github.com/AstroBusTeam/AstroBusTeam-BackEnd](https://github.com/AstroBusTeam/AstroBusTeam-BackEnd)
 * **URL del Frontend Desplegado:** [https://securitybus-730-aw-front-7bf31.firebaseapp.com/](https://securitybus-730-aw-front-7bf31.firebaseapp.com/)
