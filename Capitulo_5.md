@@ -1587,6 +1587,54 @@ Los componentes principales de la implementación fueron los siguientes:
 - **Aplicación web:** el módulo IAM incorporó la pantalla de acceso de la empresa, el almacenamiento de la sesión, una guardia de rutas que separa lo que puede ver el conductor de lo que puede ver la empresa y un interceptor de Axios que adjunta el token y cierra la sesión cuando el backend responde 401.
 La siguiente tabla reúne los commits que representan los hitos principales del Sprint. Se obtienen de cada repositorio con el comando:
 
+**Repositorio del backend**
+ 
+| Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
+|---|---|---|---|---|
+| AstroBusTeam-BackEnd | `main` | `5619c21` | Merge pull request #10 from AstroBusTeam/develop | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `eb3e9f2` | docs(fleet): explain the single active assignment rule | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `05f6aab` | docs(alerts): explain escalation of alerts to critical | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `9543e58` | docs: clarify error handling for unknown usernames and wrong passwords | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `bdcad94` | docs: clarify identity verification requirements for drivers | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `e73b072` | docs: clarify behavior for position updates and password handling in Vehicle and User models | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `6ec309c` | docs: add clarifications for priority normalization in Delivery and username uniqueness in UserCommandService | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `c72e37c` | docs: add comments in Assignment | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `73f397b` | docs: add comments in Alert | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `f420028` | docs(config): clarify JWT validation, API responses and database configuration | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `dad9fce` | docs(persistence): clarify referential integrity, cascade deletion and naming conventions | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `6e01b2e` | docs(fleet): clarify driver validation, data privacy and deletion constraints | 30/11/2026 |
+| AstroBusTeam-BackEnd | `main` | `c9fe2ee` | Merge pull request #11 from AstroBusTeam/develop | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `8751728` | feat: improve backend | 29/11/2026 |
+ 
+**Repositorio del frontend**
+ 
+| Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
+|---|---|---|---|---|
+| AstroBusTeam-FrontEnd | `develop` | `552fe70` | feat: improve frontend | 29/11/2026 |
+| AstroBusTeam-FrontEnd | `main` | `fb03484` | Merge branch 'main' into develop | 29/11/2026 |
+| AstroBusTeam-FrontEnd | `main` | `1aa6e57` | Merge pull request #10 from AstroBusTeam/develop | 29/11/2026 |
+| AstroBusTeam-FrontEnd | `develop` | `4ab9668` | docs(operations): document speed limit and warning thresholds | 30/11/2026 |
+| AstroBusTeam-FrontEnd | `develop` | `3cc568e` | docs(operations): explain the driver score formula | 30/11/2026 |
+| AstroBusTeam-FrontEnd | `develop` | `ea24674` | refactor: enhance comments for clarity in operations and shift management | 30/11/2026 |
+| AstroBusTeam-FrontEnd | `develop` | `88bc799` | refactor: enhance comments for clarity in operations routes and views | 30/11/2026 |
+| AstroBusTeam-FrontEnd | `develop` | `29f60fc` | refactor: enhance comments for clarity in alert detail, control center, staff sign-in, fleet map, and layout components | 30/11/2026 |
+| AstroBusTeam-FrontEnd | `develop` | `36910f1` | docs: document the rules for active assignment and cancellation of alerts | 30/11/2026 |
+| AstroBusTeam-FrontEnd | `develop` | `5ec19a2` | docs: document the cancellation window for the panic button | 30/11/2026 |
+| AstroBusTeam-FrontEnd | `develop` | `2c445f2` | docs: document the risks associated with creating panic alerts | 30/11/2026 |
+| AstroBusTeam-FrontEnd | `develop` | `2f7dcb3` | docs(app): clarify unauthorized handling, dark mode and tooltip configuration | 30/11/2026 |
+| AstroBusTeam-FrontEnd | `develop` | `040de2b` | docs(fleet): document resource loading and API state synchronization | 30/11/2026 |
+| AstroBusTeam-FrontEnd | `develop` | `a34d73f` | docs(iam): clarify session restoration and authentication behavior | 30/11/2026 |
+| AstroBusTeam-FrontEnd | `main` | `ee7b7d5` | Merge pull request #11 from AstroBusTeam/develop | 30/11/2026 |
+
+Los commits registrados corresponden a los cinco integrantes del equipo, lo que evidencia que todos participaron en el cierre del Sprint:
+ 
+| Integrante (GitHub) | Commits del Sprint visibles en la evidencia | Aporte |
+|---|---|---|
+| apillacag | Mejoras de backend y frontend; integración de ramas mediante Pull Requests | Consolidación de las versiones finales en `develop` y `main` |
+| BryanMR1 | Documentación de Fleet, persistencia, configuración JWT, sesión y manejo de accesos no autorizados | Reglas de validación, integridad de datos y autenticación |
+| IanNaw | Documentación de servicios de usuarios y de verificación de identidad; comentarios en vistas del frontend | Claridad del código en IAM y en la interfaz |
+| borisalvaradomillanPE | Documentación de asignaciones, escalación de alertas, puntaje del conductor y umbrales de velocidad | Reglas de negocio de Fleet, Alerts y Operations |
+| ConeroMen | Documentación de alertas, asignaciones y del botón de pánico | Reglas de alertas y de cancelación |
 
 ##### 5.2.4.5. Execution Evidence for Sprint Review
 
@@ -1814,16 +1862,16 @@ Repositorio del frontend: https://github.com/AstroBusTeam/AstroBusTeam-FrontEnd
   <img src="docs/assets/Cap5/sprint04/sprint4_contributors_backend.png" alt="Contribuciones backend" width="80%">
 
   <h5>Evidencia 2: Gráfico de contribuciones por integrante del equipo (frontend)</h5>
-  <img src="docs/assets/sprint4_contributors_frontend.png" alt="Contribuciones frontend" width="80%">
+  <img src="docs/assets/Cap5/sprint04/sprint4_contributors_frontend.png" alt="Contribuciones frontend" width="80%">
  
   <h5>Evidencia 3: Resumen de actividad mediante GitHub Pulse</h5>
-  <img src="docs/assets/sprint4_pulse_activity.png" alt="GitHub Pulse" width="80%">
+  <img src="docs/assets/Cap5/sprint04/sprint4_pulse_activity.png" alt="GitHub Pulse" width="80%">
  
   <h5>Evidencia 4: Pull Requests y merges del Sprint</h5>
-  <img src="docs/assets/sprint4_pull_requests.png" alt="Pull Requests" width="80%">
+  <img src="docs/assets/Cap5/sprint04/sprint4_pull_requests.png" alt="Pull Requests" width="80%">
  
   <h5>Evidencia 5: Organización de ramas bajo GitFlow</h5>
-  <img src="docs/assets/sprint4_gitflow_branches.png" alt="Ramas GitFlow" width="80%">
+  <img src="docs/assets/Cap5/sprint04/sprint4_gitflow_branches.png" alt="Ramas GitFlow" width="80%">
 
 </div>
 <br>
