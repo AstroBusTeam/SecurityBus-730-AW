@@ -120,6 +120,20 @@ Carrera de Ingeniería de Software<br><br><br>
         En la entrega AV2 (Sprint 3) se desarrolló e implementó el backend de servicios (RESTful API) en C# / ASP.NET Core y Entity Framework Core con arquitectura DDD, conectando la base de datos relacional y documentando los endpoints con OpenAPI / Scalar. Se integró la Web App frontend en Vue.js con el backend desplegado, se registraron las entrevistas de validación con evaluaciones heurísticas de UX, y se publicaron las primeras versiones de los videos About-the-Product y About-the-Team.
         </td>
       </tr>
+       <tr>
+        <td>V4.0</td>
+        <td>25/11/2026</td>
+        <td>
+          Alvarado Millan, Boris<br>
+          Justo Yauricasa, Alexander Paolo<br>
+          Martinez Ramos, Bryan Felix<br>
+          Pillaca Gonzales, Andy Saúl<br>
+          Nawrocki Loureiro, Ian Andre
+        </td>
+        <td style="text-align: left;">
+          Se presenta el conjunto de documentos relacionados con la ejecución del Sprint 4, donde se detallan las actividades de planificación, la organización del Sprint Backlog y la asignación definitiva de tareas entre los integrantes del equipo. Asimismo, se describen los trabajos realizados para mejorar la estabilidad y optimizar el funcionamiento de la aplicación, junto con el desarrollo y las pruebas del mecanismo de autenticación mediante Identity and Access Management (IAM) y tokens JWT. También se incluye la actualización de la documentación técnica de los servicios REST. Finalmente, se recopilan las pruebas del correcto funcionamiento del entorno implementado, las correcciones aplicadas a partir de las observaciones de evaluaciones anteriores, los avances en la integración y finalización del producto, así como los indicadores de participación y trabajo colaborativo del equipo durante la etapa final del proyecto.
+        </td>
+      </tr>
     </tbody>
   </table>
 </div>
@@ -144,6 +158,7 @@ Carrera de Ingeniería de Software<br><br><br>
 - **AV1:** - [5.2.1.8. Team Collaboration Insights during Sprint](#5218-team-collaboration-insights-during-sprint)
 - **TB1:** - [5.2.2.8. Team Collaboration Insights during Sprint](#5228-team-collaboration-insights-during-sprint)
 - **AV2:** - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
+- **TB2:** - [5.2.4.8. Team Collaboration Insights during Sprint](#5248-team-collaboration-insights-during-sprint)
 ---
 
 ## Contenido
@@ -243,6 +258,15 @@ Carrera de Ingeniería de Software<br><br><br>
       - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5236-services-documentation-evidence-for-sprint-review)
       - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5237-software-deployment-evidence-for-sprint-review)
       - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
+    - [5.2.4. Sprint 4](#524-sprint-4)
+      - [5.2.4.1. Sprint Planning 4](#5241-sprint-planning-4)
+      - [5.2.4.2. Aspect Leaders and Collaborators](#5242-aspect-leaders-and-collaborators)
+      - [5.2.4.3. Sprint Backlog 4](#5243-sprint-backlog-4)
+      - [5.2.4.4. Development Evidence for Sprint Review](#5244-development-evidence-for-sprint-review)
+      - [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review)
+      - [5.2.4.6. Services Documentation Evidence for Sprint Review](#5246-services-documentation-evidence-for-sprint-review)
+      - [5.2.4.7. Software Deployment Evidence for Sprint Review](#5247-software-deployment-evidence-for-sprint-review)
+      - [5.2.4.8. Team Collaboration Insights during Sprint](#5248-team-collaboration-insights-during-sprint)
   - [5.3. Validation Interviews](#53-validation-interviews)
     - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
     - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)

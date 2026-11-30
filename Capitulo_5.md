@@ -1086,7 +1086,7 @@ Todas las rutas utilizan el prefijo `/api/v1`, nombres en minúscula y notación
  
 - Repositorio del backend: [https://github.com/AstroBusTeam/AstroBusTeam-BackEnd](https://github.com/AstroBusTeam/AstroBusTeam-BackEnd)
 - Repositorio del frontend: [https://github.com/AstroBusTeam/AstroBusTeam-FrontEnd](https://github.com/AstroBusTeam/AstroBusTeam-FrontEnd)
-- Documentación interactiva: [https://securitybus-apg-api-hha7gwepbjhqg3b6.westus3-01.azurewebsites.net/scalar/](https://securitybus-apg-api-hha7gwepbjhqg3b6.westus3-01.azurewebsites.net/scalar/)
+- Documentación interactiva: [https://astrobus-oficial-api-apavhdhrg3c9cqdm.chilecentral-01.azurewebsites.net/scalar/](https://astrobus-oficial-api-apavhdhrg3c9cqdm.chilecentral-01.azurewebsites.net/scalar/)
 
 A continuación se presenta el registro completo de las operaciones implementadas, organizadas por módulo. En la columna de parámetros, el signo `?` indica un campo opcional; los nombres de los cuerpos (Body) corresponden a los recursos definidos en la capa de interfaces del backend.
  
@@ -1331,7 +1331,7 @@ La solución se distribuye en cuatro componentes alojados en plataformas distint
 |---|---|---|---|
 | Landing Page | GitHub Pages | Sitio estático de presentación del producto | https://github.com/AstroBusTeam/SecurityBus-landing-page-aw |
 | Web Application (Frontend) | Firebase Hosting | Aplicación Vue 3 compilada con Vite y publicada como sitio estático | https://securitybus-730-aw-front-7bf31.web.app |
-| Web Services (Backend) | Microsoft Azure – Web App Linux (.NET 10) | API REST en ASP.NET Core con documentación Scalar | https://securitybus-apg-api-hha7gwepbjhqg3b6.westus3-01.azurewebsites.net/scalar/ |
+| Web Services (Backend) | Microsoft Azure – Web App Linux (.NET 10) | API REST en ASP.NET Core con documentación Scalar | https://astrobus-oficial-api-apavhdhrg3c9cqdm.chilecentral-01.azurewebsites.net/scalar/ |
 | Base de datos | Azure Database for MySQL – servidor flexible | Base de datos relacional del backend, con acceso restringido mediante reglas de firewall y SSL | Acceso restringido (securitybus-apg-db.mysql.database.azure.com) |
  
 Dado que el frontend y el backend se publican en dominios distintos, el navegador aplica la política de mismo origen, por lo que fue necesario habilitar explícitamente las peticiones entre ambos mediante CORS. Del mismo modo, la cadena de conexión a la base de datos se inyecta mediante variables de entorno para no exponer credenciales en el código fuente.
@@ -1500,6 +1500,333 @@ Actividades colaborativas más relevantes:
 * Documentación de los endpoints con OpenAPI y Scalar en español e inglés.
 * Localización de los mensajes de error de la API.
 * Adaptación de la Web Application para consumir los Web Services.
+
+#### 5.2.4. Sprint 4
+
+##### 5.2.4.1. Sprint Planning 4
+
+La planificación del Sprint 4 cierra el ciclo de entregas del proyecto. En ella el equipo revisó el estado del producto al terminar el Sprint 3, tomó las recomendaciones de ese Sprint como punto de partida y fijó el objetivo, las historias técnicas seleccionadas y la capacidad de trabajo comprometida para la entrega final. La siguiente tabla resume el acta de la reunión.
+ 
+| Sprint # | Sprint 4 |
+|---|---|
+| **Sprint Planning Background** | |
+| Date | 16/11/2026 |
+| Time | 4:00 PM |
+| Location | Virtual |
+| Prepared By | Pillaca Gonzales, Andy Saúl |
+| Attendees (to planning meeting) | Alvarado Millan, Boris / Justo Yauricasa, Alexander Paolo / Martinez Ramos, Bryan Felix / Pillaca Gonzales, Andy Saúl / Nawrocki Loureiro, Ian Andre |
+| Sprint 3 Review Summary | Durante el Sprint 3 se construyeron los Web Services de SecurityBus con C# y ASP.NET Core (.NET 10), organizados en los bounded contexts Shared, Fleet, Operations, Alerts e IAM, con persistencia en MySQL mediante Entity Framework Core y documentación con OpenAPI y Scalar. El backend se desplegó en Microsoft Azure, la aplicación web dejó de usar la Fake API para consumirlo mediante el módulo `backend-adapter.js` y se realizaron las entrevistas de validación con evaluación heurística. |
+| Sprint 3 Retrospective Summary | El equipo destacó que dividir el trabajo por bounded context permitió avanzar en paralelo y que los Pull Requests mantuvieron un historial ordenado. Como principal oportunidad de mejora, se identificó que los endpoints no exigían credenciales: el ingreso del conductor se validaba solo con su código de empleado y cualquier cliente podía invocar las operaciones de gestión. También se acordó documentar el despliegue paso a paso para que cualquier integrante pudiera reproducirlo. |
+| **Sprint Goal & User Stories** | |
+| Sprint 4 Goal | Implementar la autenticación y la autorización de los Web Services con tokens JWT y control de permisos por rol (administrador, operador y conductor), integrar el acceso diferenciado de la empresa y del conductor en la aplicación web, volver a desplegar la solución en Microsoft Azure con su configuración por variables de entorno y cerrar las observaciones pendientes para la entrega final. El objetivo se considerará cumplido cuando ninguna operación protegida responda sin un token válido, cada rol acceda solo a lo que le corresponde y la aplicación publicada opere de extremo a extremo sobre el backend desplegado. |
+| Sprint 4 Velocity | 8 Story Points |
+| Sum of Story Points | 8 Story Points (TS07: 5, TS13: 3) |
+
+##### 5.2.4.2. Aspect Leaders and Collaborators
+
+La matriz de liderazgo y colaboración reparte las responsabilidades del Sprint de forma explícita: para cada aspecto se designa a un integrante líder (L), responsable de coordinar su avance y de responder por su calidad, y se reconoce al resto como colaboradores (C). En el Sprint 3 el trabajo se dividió por bounded context; en el Sprint 4, en cambio, la seguridad atraviesa todos los contextos, por lo que el equipo organizó los aspectos según las capas de la solución que debían cambiar. Los aspectos definidos fueron los siguientes:
+ 
+1. **IAM (autenticación y autorización):** emisión y validación de tokens JWT, roles y verificación del conductor con token.
+2. **Protección de servicios:** aplicación de los permisos por rol sobre los controladores de Fleet, Operations, Alerts y Users.
+3. **Shared (configuración de seguridad):** secreto de firma, cifrado de contraseñas, primer administrador, usuarios de ejemplo y respuestas de error localizadas.
+4. **Frontend Authentication & Deployment:** pantalla de acceso de la empresa, sesión, guardia de rutas por rol y redespliegue en Azure y Firebase.
+5. **Validation & Documentation:** pruebas de autorización por rol, documentación de los servicios y evidencias del informe.
+
+| Team Member (Last Name, First Name) | GitHub Username | IAM | Protección de servicios | Shared | Frontend Authentication & Deployment | Validation & Documentation |
+|------------------------|-----------------------|---|---|-------|---|---|
+| Alvarado Millan, Boris | borisalvaradomillanPE | C | C | **L** | C | C |
+| Justo Yauricasa, Alexander Paolo | AlexanderJusto | C | C | C | C | **L** |
+| Martinez Ramos, Bryan Felix | BryanMR1 | C | **L** | C | C | C |
+| Nawrocki Loureiro, Ian Andre | IanNaw | **L** | C | C | C | C |
+| Pillaca Gonzales, Andy Saúl | apillacag | C | C | C | **L** | C |
+ 
+Cada aspecto tuvo un líder distinto, lo que permitió desarrollar en paralelo la lógica de autenticación, la protección de los servicios y la integración con la aplicación web. La siguiente tabla precisa el alcance de cada aspecto y sus entregables principales.
+ 
+| Aspecto | Líder | Alcance | Entregables principales |
+|---|---|---|---|
+| IAM | Ian Nawrocki | Identidad y credenciales | `POST /api/v1/tokens`, servicio de generación de tokens JWT, `RequestAuthorizationMiddleware`, token del conductor en `driver-verification` |
+| Protección de servicios | Bryan Martinez | Permisos por rol en los controladores | Atributo `[Authorize]` con roles en Fleet, Operations, Alerts y Users |
+| Shared | Boris Alvarado | Configuración transversal de seguridad | Variable `TokenSettings__Secret`, cifrado BCrypt, administrador inicial, usuarios de ejemplo por rol, respuestas 401 y 403 localizadas |
+| Frontend Authentication & Deployment | Andy Pillaca | Acceso en la aplicación web y publicación | `staff-sign-in`, `authentication.guard.js`, interceptor de Axios, redespliegue en Azure y Firebase |
+| Validation & Documentation | Alexander Justo | Verificación y documentación | Pruebas de autorización por rol, documentación en Scalar con token Bearer, evidencias del Sprint |
+
+##### 5.2.4.3. Sprint Backlog 4
+
+El Sprint Backlog 4 descompone en tareas las historias seleccionadas del Product Backlog. En esta iteración se priorizaron las Technical Stories **TS07 (Servicio de autenticación de peticiones)** y **TS13 (Servicio de verificación de permisos)**, que el equipo había dejado como recomendación al cierre del Sprint 3. Como en el Sprint anterior, se registraron además tareas de soporte técnico que no derivan de una historia del Product Backlog: la integración del frontend, el redespliegue, las pruebas y la documentación, por lo que figuran sin identificador de historia.
+ 
+Tablero del Sprint 4: COMPLETAR (enlace de Trello)
+ 
+| User Story Id | User Story Title | Work Item / Task Id | Work Item / Task Title | Description | Estimation | Assigned To | Status |
+|---|---|---|---|---|---|---|---|
+| TS07 | Servicio de autenticación de peticiones | T41 | Emisión de tokens | `POST /api/v1/tokens` valida usuario y contraseña y devuelve un token JWT firmado con vigencia de 8 horas. | 4h | Ian Nawrocki | Done |
+| TS07 | Servicio de autenticación de peticiones | T42 | Protección global de peticiones | Filtro de autorización aplicado a todos los controladores; solo `tokens` y `driver-verification` son públicos. | 3h | Ian Nawrocki | Done |
+| TS07 | Servicio de autenticación de peticiones | T43 | Token del conductor | `POST /api/v1/authentication/driver-verification` devuelve, además de la identidad, un token con rol de conductor. | 2h | Ian Nawrocki | Done |
+| TS07 | Servicio de autenticación de peticiones | T44 | Secreto y primer administrador | Secreto de firma por variable de entorno (la aplicación no inicia sin él), contraseñas con BCrypt y creación del primer administrador. | 3h | Boris Alvarado | Done |
+| TS13 | Servicio de verificación de permisos | T45 | Permisos en Fleet | Roles admin, operator y driver; gestión de conductores, vehículos, rutas y asignaciones solo para admin y operator. | 3h | Bryan Martinez | Done |
+| TS13 | Servicio de verificación de permisos | T46 | Permisos en Operations y Alerts | Restricción de las operaciones de gestión de posiciones, alertas, tipos, intentos, entregas, canales y centros de control. | 3h | Alexander Justo | Done |
+| TS13 | Servicio de verificación de permisos | T47 | Gestión de usuarios | Todas las operaciones de `/api/v1/users` restringidas al rol administrador. | 2h | Bryan Martinez | Done |
+| TS13 | Servicio de verificación de permisos | T48 | Respuestas 401 y 403 | Errores `ProblemDetails` localizados en español e inglés: 401 sin token válido y 403 con rol insuficiente. | 2h | Boris Alvarado | Done |
+| — | Integración del frontend (soporte técnico) | T49 | Acceso de la empresa | Pantalla `staff-sign-in`, inicio de sesión con usuario y contraseña y sesión guardada en el navegador. | 4h | Andy Pillaca | Done |
+| — | Integración del frontend (soporte técnico) | T50 | Guardia de rutas e interceptor | Redirección según el rol, envío del token en cada petición y cierre de sesión ante una respuesta 401. | 4h | Andy Pillaca | Done |
+| — | Despliegue (soporte técnico) | T51 | Redespliegue en Azure | Nuevo grupo de recursos, servidor MySQL y Web App con las variables de seguridad y de CORS; publicación del frontend en Firebase. | 5h | Andy Pillaca | Done |
+| — | Validación (soporte técnico) | T52 | Pruebas de autorización | Casos 200, 401 y 403 por rol en Scalar y en la aplicación, y corrección de las incidencias encontradas. | 4h | Todo el equipo | Done |
+| — | Documentación de la API | T53 | Documentación de seguridad | Documentación de `tokens`, del token del conductor y de los permisos por rol en Scalar y en el informe. | 3h | Alexander Justo | Done |
+
+##### 5.2.4.4. Development Evidence for Sprint Review
+
+Esta sección presenta la evidencia del desarrollo de la iteración: qué se construyó para asegurar la solución y mediante qué commits quedó registrado en los repositorios.
+ 
+Durante el Sprint 4 el equipo incorporó la seguridad a los Web Services y a la aplicación web sin alterar la arquitectura por bounded contexts definida en el Sprint 3. En el backend, el contexto IAM pasó de verificar la identidad del conductor a emitir y validar tokens JWT. El flujo es el siguiente: el cliente obtiene un token en `POST /api/v1/tokens` (usuarios de la empresa) o en `POST /api/v1/authentication/driver-verification` (conductores) y lo envía en el encabezado `Authorization: Bearer`. Un middleware lee el token y almacena la identidad del solicitante; luego un filtro de autorización, registrado de forma global, rechaza con **401** toda petición sin token válido y con **403** toda petición cuyo rol no esté permitido para la operación.
+ 
+Los componentes principales de la implementación fueron los siguientes:
+ 
+- **Tokens JWT:** firmados con una clave secreta que se lee de la variable de entorno `TokenSettings__Secret`. Si la variable no existe o es demasiado corta, la aplicación no inicia, lo que evita publicar el backend sin protección. La vigencia del token es de 8 horas.
+- **Roles:** `admin`, `operator` y `driver`. Las operaciones de gestión de Fleet, Operations y Alerts requieren `admin` u `operator`, y la administración de usuarios requiere `admin`.
+- **Contraseñas:** se almacenan cifradas con BCrypt y nunca se devuelven en las respuestas.
+- **Endpoints públicos:** únicamente la emisión de tokens y la verificación del conductor, que es el paso previo a la sesión.
+- **Aplicación web:** el módulo IAM incorporó la pantalla de acceso de la empresa, el almacenamiento de la sesión, una guardia de rutas que separa lo que puede ver el conductor de lo que puede ver la empresa y un interceptor de Axios que adjunta el token y cierra la sesión cuando el backend responde 401.
+La siguiente tabla reúne los commits que representan los hitos principales del Sprint. Se obtienen de cada repositorio con el comando:
+
+
+##### 5.2.4.5. Execution Evidence for Sprint Review
+
+La evidencia de ejecución muestra que la seguridad funciona de extremo a extremo: que la aplicación web obtiene un token, que lo envía en cada petición, que el backend lo valida y que cada rol accede solo a lo que le corresponde. Para ello se describen los flujos que quedaron operativos y se presentan las capturas de cada pantalla.
+ 
+**Acceso diferenciado por tipo de usuario.** La aplicación distingue dos formas de ingresar. El conductor ingresa con su código de empleado en la pantalla de verificación, y el backend, además de comprobar que esté activo y tenga una unidad asignada, le entrega un token con rol de conductor. La empresa ingresa con usuario y contraseña en la pantalla de acceso de la empresa, y el backend devuelve un token con el rol del usuario (administrador u operador). Quienes tienen rol de conductor no pueden usar la pantalla de la empresa y son dirigidos al acceso del conductor.
+ 
+| Flujo | Pantalla (ruta) | Servicio del backend consumido |
+|---|---|---|
+| Verificación del conductor con token | Acceso conductor (`/iam/identity-verification`) | `POST /authentication/driver-verification` |
+| Inicio de sesión de la empresa | Acceso empresa (`/iam/staff-sign-in`) | `POST /tokens` |
+| Operación del conductor | Inicio, mapa, botón de pánico, historial (`/operations/...`) | `/shifts`, `/alerts`, `/vehicle-positions` con token de conductor |
+| Administración de la empresa | Centro de control, conductores, vehículos y asignaciones (`/administration/...`) | `/drivers`, `/vehicles`, `/assignments` con token de admin u operator |
+| Sesión vencida | Cualquier pantalla protegida | Respuesta 401: la aplicación cierra la sesión y pide ingresar de nuevo |
+ 
+**Control de acceso por rol en la interfaz.** Una guardia de rutas revisa cada navegación. Sin sesión, cualquier ruta privada redirige al acceso del conductor. Con sesión de la empresa, solo se permiten la administración y el registro de alertas. Con sesión de conductor, se bloquean la administración y el registro de alertas, que corresponden a la central.
+ 
+**Pruebas de autorización sobre los Web Services.** Se verificó el comportamiento de la API con tokens de cada rol. La tabla resume los escenarios probados y el resultado esperado.
+ 
+| Escenario | Solicitante | Resultado esperado |
+|---|---|---|
+| Consultar cualquier recurso protegido sin token | Sin token | 401 Unauthorized |
+| Iniciar sesión con credenciales incorrectas | Cualquiera | 401 Unauthorized |
+| Iniciar sesión con un usuario inactivo | Usuario inactivo | 403 Forbidden |
+| Registrar un conductor | Token de operator | 200 / 201 |
+| Registrar un conductor | Token de driver | 403 Forbidden |
+| Listar usuarios | Token de admin | 200 OK |
+| Listar usuarios | Token de operator | 403 Forbidden |
+| Verificar a un conductor con código válido | Público | 200 OK con token |
+ 
+<div align="center">
+  <h5>Acceso de la empresa con usuario y contraseña</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_staff_sign_in.png" alt="Acceso empresa" width="80%">
+</div>
+<div align="center">
+  <h5>Verificación del conductor</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_driver_verification.png" alt="Verificación del conductor" width="80%">
+</div>
+<div align="center">
+  <h5>Centro de control con la sesión de la empresa</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_control_center.png" alt="Centro de control" width="80%">
+</div>
+<div align="center">
+  <h5>Respuesta 401 sin token en Scalar</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_scalar_401.png" alt="Respuesta 401" width="80%">
+</div>
+<div align="center">
+  <h5>Acceso como rol de Operador y obtener token en Scalar</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_operator.png" alt="acceso rol operador y obtener token" width="80%">
+  <h5>Respuesta 403 con un rol insuficiente en Scalar</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_scalar_403.png" alt="Respuesta 403" width="80%">
+</div>
+
+Para ilustrar la navegación completa y las restricciones por rol se preparó un video de ejecución:
+ 
+- **Video de ejecución del Sprint 4:** 
+
+##### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+La documentación de los servicios es el contrato entre el backend y quienes lo consumen. En el Sprint 4 se actualizó para reflejar la seguridad: la especificación OpenAPI publicada en Scalar indica ahora qué operaciones son públicas, cuáles exigen un token y qué respuestas 401 y 403 puede devolver cada una. Para probar una operación protegida desde Scalar, se obtiene primero un token en `POST /api/v1/tokens` y se registra en la opción de autenticación Bearer de la herramienta.
+ 
+Con estos cambios, la API expone **67 operaciones distribuidas en 16 recursos**: el único recurso nuevo respecto al Sprint 3 es `tokens`.
+ 
+- **Repositorio del backend:** https://github.com/AstroBusTeam/AstroBusTeam-BackEnd
+- **Repositorio del frontend:** https://github.com/AstroBusTeam/AstroBusTeam-FrontEnd
+- **Documentación interactiva:** https://astrobus-oficial-api-apavhdhrg3c9cqdm.chilecentral-01.azurewebsites.net/scalar/
+
+**Módulo de Tokens**
+ 
+Permite a los usuarios de la empresa obtener un token de acceso.
+ 
+| Endpoint / Verbo HTTP | Descripción de la Acción | Parámetros Requeridos | Respuesta Esperada (JSON) |
+|---|---|---|---|
+| `POST /api/v1/tokens` | Valida las credenciales del usuario y emite un token JWT con vigencia de 8 horas. Es público. | Body: `SignInResource` (`username`, `password`). | **200 OK**: `AuthenticatedUserResource` (`username`, `role`, `driverId?`, `token`, `expiresAt`). Errores: 400, 401, 403. |
+ 
+**Módulo de Autenticación y Acceso**
+ 
+| Endpoint / Verbo HTTP | Descripción de la Acción | Parámetros Requeridos | Respuesta Esperada (JSON) |
+|---|---|---|---|
+| `POST /api/v1/authentication/driver-verification` | Verifica que el código de empleado pertenezca a un conductor habilitado con asignación activa y emite su token con rol de conductor. Es público. | Body: `VerifyDriverResource` (`employeeCode`). | **200 OK**: `DriverIdentityResource` (`driverId`, `employeeCode`, `fullName`, `vehicleId`, `vehicleCode`, `route`, `token`, `expiresAt`). Errores: 400, 403, 404. |
+ 
+**Módulo de Usuarios**
+ 
+Todas las operaciones de `/api/v1/users` (crear, listar, consultar, actualizar y eliminar) exigen un token con rol `admin`. Sin token responden 401 y con otro rol responden 403.
+ 
+**Permisos por rol sobre los recursos del sistema**
+ 
+| Recurso | Público | Cualquier usuario autenticado | admin y operator | Solo admin |
+|---|:---:|:---:|:---:|:---:|
+| `tokens` | Sí | | | |
+| `authentication/driver-verification` | Sí | | | |
+| `drivers`, `vehicles`, `bus-routes`, `assignments` (altas, ediciones y bajas) | | | Sí | |
+| `alert-types`, `control-centers`, `notification-channels`, `alert-attempts` | | | Sí | |
+| `alerts`, `deliveries`, `recipients`, `vehicle-positions` (operaciones de gestión) | | | Sí | |
+| `shifts` y demás consultas y operaciones del conductor | | Sí | | |
+| `users` | | | | Sí |
+ 
+**Respuestas de error de seguridad.** Todas siguen el estándar `ProblemDetails` (RFC 7807) y se localizan en español o inglés según el idioma de la petición:
+ 
+| Código | Cuándo ocurre |
+|---|---|
+| 401 Unauthorized | La petición no incluye un token válido o el token venció |
+| 403 Forbidden | El token es válido, pero el rol no tiene permiso para la operación, o el usuario está inactivo |
+ 
+<div align="center">
+  <h5>Scalar mostrando el recurso Tokens y la autenticación Bearer</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_scalar_tokens.png" alt="Scalar Tokens" width="80%">
+</div>
+<div align="center">
+  <h5>Obtención del token y respuesta del backend desplegado</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_token_response.png" alt="Respuesta del token" width="80%">
+</div>
+
+
+##### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+El Sprint 4 introdujo un cambio que exigió volver a desplegar el backend: la aplicación necesita ahora un secreto de firma de tokens que no puede almacenarse en el repositorio. Aprovechando este cambio, el equipo documentó el proceso completo de despliegue en una guía paso a paso, de modo que cualquier integrante pueda reproducirlo en su propia suscripción, y publicó una versión nueva de la solución en un grupo de recursos independiente. Este apartado identifica los componentes, describe el proceso seguido y presenta las evidencias.
+ 
+**A. Componentes desplegados y entornos cloud**
+ 
+| Componente | Plataforma | Descripción | URL |
+|---|---|---|---|
+| Landing Page | GitHub Pages | Sitio estático de presentación del producto | https://github.com/AstroBusTeam/SecurityBus-landing-page-aw |
+| Web Application (Frontend) | Firebase Hosting | Aplicación Vue 3 compilada con Vite, ahora apuntando al backend del Sprint 4 | https://securitybus-730-aw-front-7bf31.web.app |
+| Web Services (Backend) | Microsoft Azure, Web App Linux (.NET 10) | API REST en ASP.NET Core con autenticación JWT y documentación Scalar | https://astrobus-oficial-api-apavhdhrg3c9cqdm.chilecentral-01.azurewebsites.net/scalar/ |
+| Base de datos | Azure Database for MySQL, servidor flexible | Base relacional con acceso restringido por firewall y SSL | Acceso restringido (astrobus-oficial-mysql.mysql.database.azure.com) |
+ 
+**B. Configuración paso a paso del despliegue del backend en Microsoft Azure**
+ 
+Paso 1: Creación del grupo de recursos. Se creó el grupo `astrobus-oficial-rg` en la suscripción Azure for Students, en la región Chile Central, para agrupar los recursos de esta versión y poder administrarlos o eliminarlos conjuntamente.
+ 
+Paso 2: Creación del servidor MySQL. Se creó el servidor flexible `astrobus-oficial-mysql` (MySQL 8.0, nivel Burstable B1ms, autenticación por usuario y contraseña) y la base de datos `astrobus` con juego de caracteres `utf8mb4`. En la sección Networking se habilitó el acceso desde los servicios de Azure para la Web App y se agregó la dirección IP pública de cada integrante que necesitaba consultar los datos desde MySQL Workbench.
+ 
+Paso 3: Creación de la Web App. Se creó la aplicación `astrobus-oficial-api` con sistema operativo Linux, pila de ejecución .NET 10 y plan de precios Basic B1. Azure le asignó el dominio predeterminado con sufijo aleatorio que se muestra en la tabla anterior.
+ 
+Paso 4: Configuración de las variables de entorno. En la sección Environment variables de la Web App se registraron las siguientes variables, de modo que ningún secreto se almacena en el repositorio:
+ 
+| Variable | Propósito |
+|---|---|
+| `DATABASE_URL`, `DATABASE_USER`, `DATABASE_PASSWORD`, `DATABASE_SCHEMA` | Conexión al servidor MySQL |
+| `TokenSettings__Secret` | Clave de firma de los tokens JWT. Si falta o es muy corta, la aplicación no inicia |
+| `Database__SeedSampleData` | Carga inicial de datos de ejemplo y de los usuarios de cada rol; se desactiva una vez cargados |
+| `Cors__AllowedOrigins__0`, `__1` y `__2` | Orígenes autorizados: el entorno de desarrollo y los dos dominios de Firebase Hosting |
+ 
+Paso 5: Activación de HTTPS. En la configuración general de la Web App se activó la opción *HTTPS Only*.
+ 
+Paso 6: Compilación y publicación. Desde la carpeta de la solución se ejecutó `dotnet publish AstroBusTeam-BackEnd/AstroBusTeam-BackEnd.csproj -c Release -o out`, se comprimió el resultado en `app.zip` y se desplegó con la herramienta de línea de comandos de Azure: `az webapp deploy --resource-group astrobus-oficial-rg --name astrobus-oficial-api --src-path app.zip --type zip`.
+ 
+Paso 7: Verificación. Al iniciar, la aplicación crea las tablas y la vista `v_shift_summary` y carga los datos de ejemplo. Se abrió la documentación Scalar, se obtuvo un token en `POST /api/v1/tokens` con un usuario administrador y se comprobó que las operaciones protegidas respondían con ese token y rechazaban las peticiones sin él.
+ 
+**C. Despliegue del frontend en Firebase Hosting**
+ 
+En el archivo `.env.production` se definió `VITE_SAFEBUS_API_URL` con la dirección completa de la Web App seguida del prefijo `/api/v1`, y el archivo `.env.development` conservó la dirección del backend local. Se ejecutó `npm run build` y luego `firebase deploy --only hosting`, que publica la carpeta `dist` en el proyecto `securitybus-730-aw-front-7bf31`. Cada vez que cambia la URL del backend es necesario compilar y publicar de nuevo, porque el valor queda fijo dentro de los archivos generados.
+ 
+**D. Conexión desde MySQL Workbench**
+ 
+Para verificar los datos almacenados, cada integrante creó una conexión llamada «Azure AstroBus» con el host del servidor, el puerto 3306, el usuario administrador, el esquema `astrobus` y SSL en modo Require, y autorizó su IP en el firewall del servidor. La consulta `SELECT * FROM users;` permitió comprobar que los usuarios de cada rol y sus contraseñas cifradas estaban registrados.
+ 
+**E. Lecciones aprendidas durante el despliegue**
+ 
+- **CORS:** el navegador bloquea las peticiones desde Firebase si el origen no está autorizado en el backend. Se fijaron explícitamente los tres orígenes mediante variables de entorno y se verificó desde una ventana de incógnito para descartar copias en caché.
+- **Dominio con sufijo:** las aplicaciones nuevas de Azure reciben un dominio con un sufijo aleatorio, por lo que debe copiarse el valor exacto de *Default domain* en lugar de deducirlo del nombre.
+- **Nombres de variables:** Azure solo admite letras, números, puntos y guiones bajos; la sección anidada `TokenSettings:Secret` se escribe `TokenSettings__Secret`.
+- **Orden de la carga inicial:** los datos de ejemplo solo se cargan en tablas vacías, por lo que la variable debe activarse en el primer arranque.
+**F. Evidencias gráficas de despliegue**
+ 
+<div align="center">
+  <h5>Grupo de recursos astrobus-oficial-rg en Azure</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_azure_resource_group.png" alt="Grupo de recursos" width="80%">
+</div>
+<div align="center">
+  <h5>Web App astrobus-oficial-api (Overview con Default domain)</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_azure_webapp.png" alt="Web App" width="80%">
+</div>
+<div align="center">
+  <h5>Variables de entorno de la Web App (sin mostrar los valores secretos)</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_azure_env_vars.png" alt="Variables de entorno" width="80%">
+</div>
+<div align="center">
+  <h5>Servidor MySQL astrobus-oficial-mysql y base de datos astrobus</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_azure_mysql.png" alt="Servidor MySQL" width="80%">
+</div>
+<div align="center">
+  <h5>Despliegue exitoso con Azure CLI</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_azure_deploy_cli.png" alt="Despliegue con Azure CLI" width="80%">
+</div>
+<div align="center">
+  <h5>Conexión «Azure AstroBus» y tabla users en MySQL Workbench</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_workbench_users.png" alt="MySQL Workbench" width="80%">
+</div>
+<div align="center">
+  <h5>Frontend publicado en Firebase Hosting consumiendo el backend con autenticación</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_frontend_firebase.png" alt="Frontend en Firebase" width="80%">
+</div>
+
+##### 5.2.4.8. Team Collaboration Insights during Sprint
+
+Durante el Sprint 4 se mantuvo la estrategia GitFlow definida para el proyecto. Cada aspecto del Sprint se desarrolló en una rama propia creada a partir de `develop`, y los cambios se integraron mediante Pull Requests que fueron revisados antes de incorporarse; luego, los cambios verificados de `develop` pasaron a `main`. Los commits siguieron la convención Conventional Commits (`feat`, `fix`, `docs`, `chore`), lo que facilita rastrear el propósito de cada cambio. A diferencia del Sprint 3, en el que cada integrante construyó un bounded context completo, la seguridad atravesó todos los contextos, por lo que fue necesario coordinar con más frecuencia: los cambios en los controladores de Fleet, Operations y Alerts debían alinearse con el modelo de roles definido en IAM.
+ 
+| Integrante | Aporte principal en el Sprint 4 |
+|---|---|
+| Andy Pillaca (apillacag) | Acceso de la empresa, sesión, guardia de rutas por rol e interceptor en el frontend; redespliegue en Azure y Firebase; guía de despliegue |
+| Boris Alvarado (borisalvaradomillanPE) | Configuración transversal de seguridad: secreto de firma, cifrado de contraseñas, primer administrador, usuarios de ejemplo y errores 401 y 403 localizados |
+| Bryan Martinez (BryanMR1) | Permisos por rol en los controladores de Fleet y restricción de la gestión de usuarios al administrador |
+| Alexander Justo (AlexanderJusto) | Permisos por rol en Operations y Alerts; pruebas de autorización por rol; documentación de seguridad en Scalar y en el informe |
+| Ian Nawrocki (IanNaw) | Contexto IAM: emisión y validación de tokens JWT, middleware de autorización y token del conductor |
+ 
+Las evidencias muestran que todos los integrantes participaron en el desarrollo, con commits distribuidos a lo largo del Sprint e integraciones frecuentes hacia `develop`. Entre las actividades colaborativas más relevantes destacan:
+ 
+- Diseño conjunto del modelo de roles (administrador, operador y conductor) y de qué operaciones corresponde a cada uno.
+- Implementación de la autenticación con tokens JWT y de la autorización por rol sobre los Web Services.
+- Integración del acceso diferenciado de la empresa y del conductor en la aplicación web.
+- Pruebas cruzadas entre frontend y backend con tokens de cada rol, y corrección de las incidencias detectadas.
+- Redespliegue de la solución en Azure y elaboración de una guía paso a paso para que cualquier integrante pueda reproducir el despliegue.
+- Actualización de la documentación de los servicios y del informe para la entrega final.
+El backend del proyecto registra COMPLETAR commits durante el Sprint y el frontend COMPLETAR, repartidos entre los cinco integrantes.
+ 
+Repositorio del backend: https://github.com/AstroBusTeam/AstroBusTeam-BackEnd
+ 
+Repositorio del frontend: https://github.com/AstroBusTeam/AstroBusTeam-FrontEnd
+ 
+<div align="center">
+
+  <h5>Evidencia 1: Gráfico de contribuciones por integrante del equipo (backend)</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_contributors_backend.png" alt="Contribuciones backend" width="80%">
+
+  <h5>Evidencia 2: Gráfico de contribuciones por integrante del equipo (frontend)</h5>
+  <img src="docs/assets/sprint4_contributors_frontend.png" alt="Contribuciones frontend" width="80%">
+ 
+  <h5>Evidencia 3: Resumen de actividad mediante GitHub Pulse</h5>
+  <img src="docs/assets/sprint4_pulse_activity.png" alt="GitHub Pulse" width="80%">
+ 
+  <h5>Evidencia 4: Pull Requests y merges del Sprint</h5>
+  <img src="docs/assets/sprint4_pull_requests.png" alt="Pull Requests" width="80%">
+ 
+  <h5>Evidencia 5: Organización de ramas bajo GitFlow</h5>
+  <img src="docs/assets/sprint4_gitflow_branches.png" alt="Ramas GitFlow" width="80%">
+
+</div>
+<br>
 
 ### 5.3. Validation Interviews
 
@@ -2066,6 +2393,18 @@ El uso de GitFlow, Pull Requests y Conventional Commits mantuvo un historial ord
 
 Las entrevistas y la evaluación heurística aportaron evidencia sobre la usabilidad del botón de pánico y del centro de control
 
+Seguridad de extremo a extremo. El Sprint 4 incorporó autenticación con tokens JWT y autorización por rol (administrador, operador y conductor) en los Web Services. Ahora ninguna operación de la API responde sin un token válido, con excepción de la emisión de tokens y la verificación del conductor, y cada rol accede solo a las operaciones que le corresponden.
+
+Acceso diferenciado por actor. El conductor ingresa con su código de empleado y recibe un token, mientras que la empresa ingresa con usuario y contraseña. Esta separación respeta la forma de trabajo de cada usuario: el conductor necesita un acceso rápido, y la central necesita un acceso con más garantías.
+
+Defensa en dos capas. La aplicación web restringe la navegación según el rol, y el backend vuelve a verificar cada petición. Esto evita que la seguridad dependa solo de la interfaz, ya que ocultar una pantalla no impide invocar el servicio.
+
+Despliegue reproducible y sin secretos en el repositorio. El secreto de firma de los tokens y las credenciales de la base de datos se configuran por variables de entorno, y la aplicación se niega a iniciar si falta el secreto. Además, se documentó el despliegue completo en Azure y Firebase, con las lecciones aprendidas sobre CORS y la configuración de variables, lo que permite que cualquier integrante lo repita.
+
+Experiencia de sesión consistente. El interceptor de peticiones adjunta el token automáticamente y cierra la sesión cuando vence, lo que evita pantallas con datos que ya no se pueden consultar.
+
+Trabajo colaborativo transversal. La seguridad atravesó todos los bounded contexts, y el equipo la integró mediante aspectos coordinados, GitFlow y Pull Requests, manteniendo el historial ordenado y trazable.
+
 **Recomendaciones**
 
 Se recomienda priorizar una experiencia de uso sencilla y rápida, especialmente en funcionalidades destinadas a situaciones de emergencia, evitando procesos complejos que puedan dificultar su utilización por parte del conductor.
@@ -2080,11 +2419,19 @@ Comunicación en tiempo real. Las alertas y la posición de las unidades hoy se 
 
 Reemplazar la Fake API por los Web Services reales y documentarlos con OpenAPI, ya que json-server no valida datos ni ofrece seguridad.
 
-Autenticación real. Hoy el ingreso se valida solo con el código de empleado; conviene usar tokens y control de permisos por rol (conductor y empresa).
-
-Autenticación y permisos reales. Los endpoints hoy no exigen credenciales. Conviene implementar tokens y control de permisos por rol (conductor y empresa), como contemplan TS07 y TS13 del Product Backlog.
-
 Comunicación en tiempo real. Las alertas y las posiciones se consultan por solicitud. Para que la central reaccione a tiempo se necesita un mecanismo como WebSockets o actualización periódica.
+
+Gestión de la vigencia de las sesiones. Hoy el token dura 8 horas y, al vencer, el usuario debe ingresar de nuevo. Conviene evaluar un mecanismo de renovación para no interrumpir un turno en curso.
+
+Protección contra intentos repetidos. Se recomienda limitar los intentos fallidos de inicio de sesión y registrar los accesos, para detectar el uso indebido de credenciales.
+
+Gestión de secretos. Para un entorno real, se recomienda guardar el secreto de firma y las credenciales en un servicio de gestión de secretos, como Azure Key Vault, y rotarlos periódicamente.
+
+Credenciales de los datos de ejemplo. Los usuarios de ejemplo tienen contraseñas conocidas, por lo que deben desactivarse o reemplazarse antes de operar con usuarios reales.
+
+Pruebas automatizadas y despliegue continuo. Los casos de autorización se verificaron de forma manual. Se recomienda automatizarlos y publicar los cambios mediante un flujo de integración continua.
+
+Servicios pendientes y comunicación en tiempo real. Quedan por implementar las Technical Stories de ocupación (TS09), baja lógica (TS11) y métricas (TS12), y un mecanismo de actualización en tiempo real, como WebSockets, para que la central reaccione a las alertas y a las posiciones sin consultarlas.
 
 ---
 
