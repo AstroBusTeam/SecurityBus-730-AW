@@ -136,8 +136,8 @@ Carrera de Ingeniería de Software<br><br><br>
 * **URL del Frontend Desplegado:** [https://securitybus-730-aw-front-7bf31.firebaseapp.com/](https://securitybus-730-aw-front-7bf31.firebaseapp.com/)
 * **URL del Backend Desplegado(Scalar):** [https://securitybus-apg-api-hha7gwepbjhqg3b6.westus3-01.azurewebsites.net/scalar/](https://securitybus-apg-api-hha7gwepbjhqg3b6.westus3-01.azurewebsites.net/scalar/)
 * **URL del Fake API Desplegado:** [https://astro-bus-team-fake-api-aw-730.vercel.app/](https://astro-bus-team-fake-api-aw-730.vercel.app/)
-* **Video About The Team:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQCDzdRaUgjuR7_A6wLU2kzNAQOKhB_g4_Eb-bameeJIdE8](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQCDzdRaUgjuR7_A6wLU2kzNAQOKhB_g4_Eb-bameeJIdE8)
-* **Video About The Product:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQA75tEzboSwR77C6KPDJLSFAWWD6eJThvF8O-gdQ4l_BLI](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQA75tEzboSwR77C6KPDJLSFAWWD6eJThvF8O-gdQ4l_BLI)
+* **Video About The Team:** https://youtu.be/56sEjoQ08Gk
+* **Video About The Product:** https://youtu.be/lwVERFRwjmY
 
 ## Project Report Collaboration Insights
 
