@@ -137,7 +137,7 @@ Carrera de Ingeniería de Software<br><br><br>
 * **URL del Backend Desplegado(Scalar):** [https://securitybus-apg-api-hha7gwepbjhqg3b6.westus3-01.azurewebsites.net/scalar/](https://securitybus-apg-api-hha7gwepbjhqg3b6.westus3-01.azurewebsites.net/scalar/)
 * **URL del Fake API Desplegado:** [https://astro-bus-team-fake-api-aw-730.vercel.app/](https://astro-bus-team-fake-api-aw-730.vercel.app/)
 * **Video About The Team:** https://youtu.be/56sEjoQ08Gk
-* **Video About The Product:** https://youtu.be/lwVERFRwjmY
+* **Video About The Product:** [https://youtu.be/kXPcDeqBa3o](https://youtu.be/kXPcDeqBa3o)
 
 ## Project Report Collaboration Insights
 
