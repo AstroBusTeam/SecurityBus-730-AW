@@ -3978,7 +3978,8 @@ Evalúa: Barreras de adopción y confianza.
 - Duración: 8:19
 
 **Link:** <br> 
-[https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241b676_upc_edu_pe/IQBZw6dHrB32S7PLACsHUi4MAcKLLLJnrr5v8J-XwGl7F1Y?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vPKXoG](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241b676_upc_edu_pe/IQBZw6dHrB32S7PLACsHUi4MAcKLLLJnrr5v8J-XwGl7F1Y?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vPKXoG)
+https://youtu.be/n2F7nvnLQew
+
 
 **Resumen:** <br>
 Durante la entrevista, el participante indicó que desempeña funciones relacionadas con la administración y supervisión de las operaciones de una empresa de transporte público que cuenta actualmente con 12 unidades distribuidas en 4 rutas dentro de Lima Metropolitana. Comentó que la empresa suele enterarse de los incidentes mediante llamadas telefónicas y mensajes de WhatsApp enviados por los conductores. Sin embargo, señaló que durante una emergencia pueden presentarse demoras de aproximadamente 15 minutos debido a la falta de información precisa sobre la ubicación de las unidades. Actualmente utilizan herramientas como llamadas, mensajería y GPS para supervisar los recorridos, pero consideran que sería conveniente contar con una plataforma que centralice esta información.
@@ -3989,6 +3990,8 @@ Entre las principales oportunidades de mejora, recomendó incorporar informació
 
 **Evidencia:** <br>
 ![Entrevista 1](docs/assets/Cap5/sprint03/interviews/validacionkiara.png)
+
+---
 
 **Entrevista 2: Empresas y organizaciones operadoras**
 
@@ -4002,7 +4005,7 @@ Entre las principales oportunidades de mejora, recomendó incorporar informació
 - Duración: 3:03
 
 **Link:** <br> 
-[https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQCDI1WlTJuUTq_Mo8X43es9AYwRfayQ-WNW0mrSjkBWj5U?e=XSGcIx](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQCDI1WlTJuUTq_Mo8X43es9AYwRfayQ-WNW0mrSjkBWj5U?e=XSGcIx)
+https://youtu.be/GxN68AmgXF0
 
 **Resumen:** <br>
 Durante la entrevista, el participante manifestó que es dueño de una empresa de transporte público y que actualmente cuenta con GPS en casi todas sus unidades; sin embargo, indicó que esta herramienta solo le permite conocer la ubicación de los vehículos, por lo que, cuando una unidad se detiene, no puede distinguir si se trata de tráfico, una avería o un asalto. En esos casos debe llamar al conductor, quien muchas veces no contesta por encontrarse manejando, lo que evidencia la necesidad de conocer en tiempo real lo que ocurre durante los recorridos.
@@ -4013,6 +4016,8 @@ Entre las principales oportunidades de mejora, recomendó incorporar la direcci�
 
 **Evidencia:** <br>
 ![Entrevista 2](docs/assets/Cap5/sprint03/interviews/validacionian.png)
+
+---
 
 **Entrevista 3: Empresas y organizaciones operadoras**
 
@@ -4026,7 +4031,7 @@ Entre las principales oportunidades de mejora, recomendó incorporar la direcci�
 - Duración: 7:19
 
 **Link:** <br> 
-[https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQBGnejGYUzOSK_z5d7F2aTGARuQDp7JrUQD93eyCDR99xk?e=HE750q](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQBGnejGYUzOSK_z5d7F2aTGARuQDp7JrUQD93eyCDR99xk?e=HE750q)
+https://youtu.be/ZA6BMne6t4Y
 
 **Resumen:** <br>
 
@@ -4041,6 +4046,7 @@ Finalmente, el participante manifestó una valoración positiva de SecurityBus y
 **Evidencia:** <br>
 ![Entrevista 2](docs/assets/Cap5/sprint03/interviews/ER2.png)
 
+---
 
 **Segmento 2: Conductores de transporte público**
 
@@ -4056,7 +4062,7 @@ Finalmente, el participante manifestó una valoración positiva de SecurityBus y
 - Duración: 9:26
 
 **Link:** <br> 
-[https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQBgJA3ovdu1T5DeOfHjErP-AecmnN3ZitwgjoBoHZFRusg?e=CZxiWO&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQBgJA3ovdu1T5DeOfHjErP-AecmnN3ZitwgjoBoHZFRusg?e=CZxiWO&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+https://youtu.be/CCB8cJUYkFA
 
 **Resumen:** <br>
 Durante la entrevista, el participante manifestó que ha experimentado situaciones de inseguridad durante sus recorridos, incluyendo dos asaltos y amenazas relacionadas con el cobro de cupos. Destacó que una de sus principales dificultades es solicitar ayuda durante un incidente, debido a que utilizar la radio o realizar llamadas puede resultar complicado y ponerlo en una situación de mayor riesgo. Por ello, valoró especialmente la implementación de un botón de pánico que permita enviar alertas de manera rápida y discreta, compartiendo su ubicación en tiempo real con la central.
@@ -4082,7 +4088,7 @@ Entre las principales oportunidades de mejora, recomendó aumentar el tamaño de
 - Duración: 10:16
 
 **Link:** <br> 
-[https://upcedupe-my.sharepoint.com/:v:/g/personal/u20191c054_upc_edu_pe/IQCj6j-ubQbzT7XjdWLrK-OmARu7lMfFPhWIE_DQIsSvxYA?e=AtvhLA&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20191c054_upc_edu_pe/IQCj6j-ubQbzT7XjdWLrK-OmARu7lMfFPhWIE_DQIsSvxYA?e=AtvhLA&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+https://youtu.be/nf5it53Ai_w
 
 **Resumen:** <br>
 Durante la entrevista, el conductor con aproximadamente dos años de experiencia que trabaja en turnos de 6:00 a 11:00 a. m. y de 3:00 a 7:00 p. m., manifestó que él y otros compañeros de la empresa han enfrentado amenazas durante sus recorridos, principalmente en los tramos previos a llegar a la zona de destino en San Martín. Explicó que actualmente se comunican mediante un grupo de mensajería entre conductores, cobradores y gerentes, pero que este medio no funciona de forma eficaz, ya que la respuesta de la empresa no es inmediata y es necesario insistir para obtener atención. Mencionó que los buses cuentan con cámaras orientadas al ingreso y salida de pasajeros, por lo que valoró la existencia de un botón de alerta que permita pedir ayuda sin tener que comunicarse ni llamar desde un celular.
@@ -4093,6 +4099,8 @@ Entre las principales oportunidades de mejora, esperaba recibir una notificació
 
 **Evidencia:** <br>
 ![Entrevista 2](docs/assets/Cap5/sprint03/interviews/interview2.png)
+
+---
 
 **Entrevista 3: Conductor de transporte público**
 
@@ -4106,7 +4114,7 @@ Entre las principales oportunidades de mejora, esperaba recibir una notificació
 - Duración: 7:26
 
 **Link:** <br> 
-[https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241b676_upc_edu_pe/IQC6dKFbFhO4SquibxScvd-mAfnunYmKTgrJkdy3XBoyKk0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=DH2Mo3](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241b676_upc_edu_pe/IQC6dKFbFhO4SquibxScvd-mAfnunYmKTgrJkdy3XBoyKk0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=DH2Mo3)
+https://youtu.be/KzHN6_0Wf_Q 
 
 **Resumen:** <br>
 Durante la entrevista, el participante manifestó que cuenta con cinco años de experiencia trabajando como conductor de transporte público, realizando recorridos urbanos en diferentes horarios, incluyendo turnos nocturnos. Comentó que ha presenciado situaciones de inseguridad, como robos, amenazas y extorsiones hacia conductores. Asimismo, señaló que cuando ocurre una emergencia intenta comunicarse con la empresa mediante llamadas telefónicas, aunque no siempre obtiene una respuesta inmediata. Por ello, consideró importante contar con un mecanismo de comunicación directa y un botón de emergencia que permita solicitar ayuda rápidamente.
@@ -4117,6 +4125,8 @@ Entre las principales oportunidades de mejora, destacó la importancia de manten
 
 **Evidencia:** <br>
 ![Entrevista 3](docs/assets/Cap5/sprint03/interviews/validacionkevin.png)
+
+---
 
 #### 5.3.3. Evaluaciones según heurísticas
 
