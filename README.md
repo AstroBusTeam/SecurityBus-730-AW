@@ -822,15 +822,13 @@ User: Conductores de transporte público
 Link:<br>
 https://youtu.be/8EW6sGKNqbM
 
----
-
 **Resumen:**<br>
 
 El entrevistado Diego, de 30 años, es conductor de transporte público. Su labor diaria consiste en la conducción de buses, enfrentando de manera constante la congestión vehicular de Lima y el estricto control de tránsito en las zonas céntricas, lo que le dificulta e imposibilita manipular el teléfono móvil mientras maneja por el riesgo de ser multado. Respecto a la seguridad, aunque afortunadamente no ha presenciado situaciones delictivas de manera directa, percibe un incremento sostenido de la inseguridad y una falta de apoyo de las autoridades al sector transporte, identificando a los distritos de Lima Norte y Lima Sur (como Villa El Salvador, San Juan de Miraflores o Villa María del Triunfo) como los de mayor riesgo debido a la escasa presencia policial.
 
 Actualmente, para gestionar emergencias o accidentes, su primer canal de comunicación es la llamada telefónica hacia la empresa que lo contrata, recurriendo como alternativas secundarias a servicios municipales o al contacto con familiares y amigos. Frente a la propuesta de soluciones tecnológicas, demuestra una actitud altamente receptiva hacia un sistema de seguridad y seguimiento. Destaca que herramientas como un botón de pánico silencioso, el monitoreo en tiempo real (integrado al vehículo para detectar desvíos de ruta) y la transmisión de audio y video en vivo son funcionalidades clave. Para él, estas opciones le brindarían el respaldo de no sentirse solo, permitiendo a la central deducir anomalías y enviar asistencia rápida (como grúas o auxilio mecánico). Finalmente, enfatiza que cualquier aplicación enfocada en el conductor debe priorizar la accesibilidad, exigiendo una interfaz directa con un botón de alerta en la pantalla principal para responder en cuestión de segundos ante un evento crítico.<br>
 
----
+
 
 **Evidencia:**<br>
 
@@ -850,13 +848,11 @@ Actualmente, para gestionar emergencias o accidentes, su primer canal de comunic
 Link:<br>
 https://youtu.be/qDU_hzA5RSE 
 
----
 
 **Resumen:**<br>
 
 El entrevistado Renzo, conductor de transporte público, indica que no ha presenciado directamente incidentes de inseguridad recientemente, pero sí conoce casos de compañeros de su misma empresa que han recibido notas y mensajes extorsivos. Frente a una emergencia, espera que su empresa aplique planes de contingencia y se coordine activamente con la policía para resguardar la vida del personal. Identifica la noche y los trayectos de retorno —cuando hay menor afluencia de pasajeros y calles más despejadas— como los momentos de mayor riesgo para sufrir asaltos o atentados. Asimismo, señala que la principal dificultad para comunicarse durante el manejo es la imposibilidad de manipular el celular mientras conduce debido al tráfico y al control por cámaras. Ante esto, valora positivamente un botón de pánico silencioso y el rastreo por ubicación en tiempo real, ya que permitirían a la empresa detectar anomalías —como la falta de movimiento— y enviar auxilio de forma rápida y sencilla sin necesidad de realizar llamadas.<br>
 
----
 
 **Evidencia:**<br>
 
@@ -876,7 +872,6 @@ El entrevistado Renzo, conductor de transporte público, indica que no ha presen
 Link:<br>
 https://youtu.be/O86fAHGv5I0 
 
----
 
 **Resumen:**<br>
 
@@ -884,7 +879,6 @@ La entrevistada Janet tiene 53 años, trabaja para una empresa de transporte pub
 
 Cuando sucede alguna emergencia o accidente ya que no tiene un sistema que le permita actual de inmediato debe esperar que el evento pase y recién poder pedir ayuda, la cual muchas veces no es efectiva ya que llega cuando todo ya sucedió, ella nos indica que seria bueno que exista una herramienta tecnológica que le permita responder de forma inmediata y discreta ante los peligros que suceden durante su trabajo, indica que le parece una buena opción el botón de emergencia pero también requiere una intervención real y un apoyo mutuo entre la empresa y las autoridades , también le parece interesante la idea de que la empresa puede monitorear el vehículo en todo momento porque las zonas no siempre tienen cobertura y no siempre se podra pedir ayuda de forma efectiva.
 
----
 
 **Evidencia:**<br>
 
@@ -906,7 +900,6 @@ Cuando sucede alguna emergencia o accidente ya que no tiene un sistema que le pe
 Link:<br>
 https://youtu.be/MvWqWy0qacM
 
----
 
 **Resumen:**<br>
 
@@ -914,7 +907,6 @@ La representante de ETUCHISA SAC señala que actualmente la empresa gestiona las
 Entre los principales riesgos que afectan a la empresa se encuentran la extorsión y los robos, los cuales representan una preocupación para la seguridad de conductores y pasajeros. Ante un incidente, la comunicación mediante medios tradicionales dificulta conocer rápidamente lo ocurrido y actuar de manera oportuna. Asimismo, la empresa presenta dificultades para realizar un seguimiento constante de sus unidades y conductores durante la jornada.
 La entrevistada considera que una solución tecnológica que permita monitorear las unidades en tiempo real y enviar alertas de emergencia con ubicación GPS podría facilitar la atención de incidentes y mejorar la capacidad de respuesta de la empresa. También considera importante que la central pueda recibir información relevante al momento de producirse una emergencia. Finalmente, manifiesta que entre los principales factores que podrían influir en la implementación de este tipo de sistema se encuentran el costo de implementación y la capacitación del personal.<br>
 
----
 
 **Evidencia:**<br>
 
@@ -934,7 +926,6 @@ La entrevistada considera que una solución tecnológica que permita monitorear 
 Link:<br>
 https://youtu.be/5E_0ktoDSDk
 
----
 
 **Resumen:**<br>
 El entrevistado, propietario de 12 unidades de transporte público que realizan el recorrido desde Pacasmayo hasta Santa Anita, manifiesta que la empresa y sus conductores desarrollan sus actividades en un entorno de alta inseguridad. La extorsión constituye el principal riesgo, debido a los constantes cobros de cupos y amenazas dirigidas hacia los transportistas. Además, señala que las organizaciones criminales pueden llegar a conocer información personal de los conductores, incrementando su nivel de vulnerabilidad.
@@ -942,7 +933,6 @@ Ante situaciones de emergencia, la respuesta de las autoridades suele ser lenta,
 
 El entrevistado considera que el uso de herramientas tecnológicas para monitorear las unidades y atender emergencias podría contribuir a mejorar la seguridad durante los recorridos. Entre las alternativas que considera útiles se encuentran las cámaras, sensores y sistemas de monitoreo. Asimismo, muestra una percepción favorable hacia una solución que permita generar alertas y proporcionar información a la central durante una emergencia. Sin embargo, señala que para implementar adecuadamente este tipo de sistema sería necesario considerar la capacitación de los usuarios y del personal encargado de utilizar la plataforma.<br>
 
----
 
 Link
 
@@ -962,13 +952,11 @@ Link
 Link:<br>
 https://youtu.be/0iuuQLrWrmc
 
----
 
 **Resumen:**<br>
 
 El representante de la empresa Nueva Estrella describe un contexto altamente crítico donde la extorsión es el principal problema estructural, con cobros elevados por parte de organizaciones criminales, incluso múltiples grupos simultáneamente. Menciona que estas situaciones generan escasez de conductores, ya que muchos abandonan el trabajo o migran al extranjero por temor. La empresa no cuenta con mecanismos efectivos de prevención. Reconoce que no existen herramientas tecnológicas adecuadas y que dependen de procesos manuales. Considera que una solución tecnológica sería útil, especialmente si permite comunicación directa con autoridades, pero señala que su principal preocupación es la falta de respuesta del Estado.<br>
 
----
 
 **Evidencia:**<br>
 
@@ -988,7 +976,6 @@ El representante de la empresa Nueva Estrella describe un contexto altamente cr�
 Link:<br>
 https://youtu.be/W8gGj36mgvk 
 
----
 
 **Resumen:**<br>
 
@@ -996,7 +983,6 @@ La representante entrevistada indica que su empresa gestiona las emergencias de 
 
 La principal limitación para conocer en tiempo real lo que ocurre dentro de una unidad es que el GPS solo permite ver la ubicación, mas no lo que sucede a bordo: si una unidad se detiene o se desvía, no es posible distinguir si se trata de tráfico, una avería o un asalto. Algunas unidades cuentan con cámaras, pero estas graban de forma local y el video se revisa recién después del incidente, además el conductor no puede comunicarse durante una emergencia sin exponerse. Sobre los riesgos que más afectan a la empresa, señala en primer lugar la extorsión —que incluye cobro de cupos, amenazas y ataques contra conductores y unidades—, seguida de los asaltos a pasajeros y personal, las agresiones dentro de las unidades, los accidentes de tránsito y el robo de autopartes; estos riesgos generan además una alta rotación de conductores y dificultades para operar en ciertas rutas y horarios.<br>
 
----
 
 **Evidencia:**<br>
 
