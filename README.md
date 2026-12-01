@@ -11,7 +11,7 @@ Carrera de Ingeniería de Software<br><br><br>
 **NRC** 
 <br><br>8074<br>
 
-**Informe del Avance 02**
+**Informe del Trabajo Final**
 
 **Docente**
 <br><br>Sánchez Ponce, Alex Humberto <br>
@@ -57,7 +57,7 @@ Carrera de Ingeniería de Software<br><br><br>
 
   <br>Período 202620<br>
 
-  Octubre 2026
+  Noviembre 2026
 
 </div>
 
@@ -144,14 +144,15 @@ Carrera de Ingeniería de Software<br><br><br>
 - **URL del Repositorio de la Landing Page:** [https://github.com/AstroBusTeam/SecurityBus-landing-page-aw](https://github.com/AstroBusTeam/SecurityBus-landing-page-aw)
 - **Video Exposición AV1:** [https://youtu.be/NsPdTsHTe4Q](https://youtu.be/NsPdTsHTe4Q)
 - **Video Exposición TB1:** [https://youtu.be/Wu_wtJqtCWE](https://youtu.be/Wu_wtJqtCWE)
-* **Video Exposición AV2:** [https://youtu.be/U0x57POIsGQ](https://youtu.be/U0x57POIsGQ)
-* **URL del Repositorio del Frontend:** [https://github.com/AstroBusTeam/AstroBusTeam-FrontEnd](https://github.com/AstroBusTeam/AstroBusTeam-FrontEnd)
-* **URL del Repositorio del Backend:** [https://github.com/AstroBusTeam/AstroBusTeam-BackEnd](https://github.com/AstroBusTeam/AstroBusTeam-BackEnd)
-* **URL del Frontend Desplegado:** [https://securitybus-730-aw-front-7bf31.firebaseapp.com/](https://securitybus-730-aw-front-7bf31.firebaseapp.com/)
-* **URL del Backend Desplegado(Scalar):** [https://astrobus-oficial-api-apavhdhrg3c9cqdm.chilecentral-01.azurewebsites.net/scalar](https://astrobus-oficial-api-apavhdhrg3c9cqdm.chilecentral-01.azurewebsites.net/scalar)
-* **URL del Fake API Desplegado:** [https://astro-bus-team-fake-api-aw-730.vercel.app/](https://astro-bus-team-fake-api-aw-730.vercel.app/)
-* **Video About The Team:** [https://youtu.be/56sEjoQ08Gk](https://youtu.be/56sEjoQ08Gk)
-* **Video About The Product:** [https://youtu.be/kXPcDeqBa3o](https://youtu.be/kXPcDeqBa3o)
+- **Video Exposición AV2:** [https://youtu.be/U0x57POIsGQ](https://youtu.be/U0x57POIsGQ)
+- **Video Exposición TB2:** []()
+- **URL del Repositorio del Frontend:** [https://github.com/AstroBusTeam/AstroBusTeam-FrontEnd](https://github.com/AstroBusTeam/AstroBusTeam-FrontEnd)
+- **URL del Repositorio del Backend:** [https://github.com/AstroBusTeam/AstroBusTeam-BackEnd](https://github.com/AstroBusTeam/AstroBusTeam-BackEnd)
+- **URL del Frontend Desplegado:** [https://securitybus-730-aw-front-7bf31.firebaseapp.com/](https://securitybus-730-aw-front-7bf31.firebaseapp.com/)
+- **URL del Backend Desplegado(Scalar):** [https://astrobus-oficial-api-apavhdhrg3c9cqdm.chilecentral-01.azurewebsites.net/scalar](https://astrobus-oficial-api-apavhdhrg3c9cqdm.chilecentral-01.azurewebsites.net/scalar)
+- **URL del Fake API Desplegado:** [https://astro-bus-team-fake-api-aw-730.vercel.app/](https://astro-bus-team-fake-api-aw-730.vercel.app/)
+- **Video About The Team:** [https://youtu.be/56sEjoQ08Gk](https://youtu.be/56sEjoQ08Gk)
+- **Video About The Product:** [https://youtu.be/kXPcDeqBa3o](https://youtu.be/kXPcDeqBa3o)
 
 ## Project Report Collaboration Insights
 
