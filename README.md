@@ -3894,7 +3894,7 @@ Cada aspecto tuvo un líder distinto, lo que permitió desarrollar en paralelo l
 
 El Sprint Backlog 4 descompone en tareas las historias seleccionadas del Product Backlog. En esta iteración se priorizaron las Technical Stories **TS07 (Servicio de autenticación de peticiones)** y **TS13 (Servicio de verificación de permisos)**, que el equipo había dejado como recomendación al cierre del Sprint 3. Como en el Sprint anterior, se registraron además tareas de soporte técnico que no derivan de una historia del Product Backlog: la integración del frontend, el redespliegue, las pruebas y la documentación, por lo que figuran sin identificador de historia.
  
-Tablero del Sprint 4: COMPLETAR (enlace de Trello)
+Tablero del Sprint 4: [https://trello.com/invite/b/6b0e469dbce5c862c17f5fe1/ATTI89e60e0d07ca525fbb258a0b45eb0da1E2EE35CD/sprint-4](https://trello.com/invite/b/6b0e469dbce5c862c17f5fe1/ATTI89e60e0d07ca525fbb258a0b45eb0da1E2EE35CD/sprint-4)
  
 | User Story Id | User Story Title | Work Item / Task Id | Work Item / Task Title | Description | Estimation | Assigned To | Status |
 |---|---|---|---|---|---|---|---|
@@ -4190,7 +4190,7 @@ Las evidencias muestran que todos los integrantes participaron en el desarrollo,
 - Pruebas cruzadas entre frontend y backend con tokens de cada rol, y corrección de las incidencias detectadas.
 - Redespliegue de la solución en Azure y elaboración de una guía paso a paso para que cualquier integrante pueda reproducir el despliegue.
 - Actualización de la documentación de los servicios y del informe para la entrega final.
-El backend del proyecto registra COMPLETAR commits durante el Sprint y el frontend COMPLETAR, repartidos entre los cinco integrantes.
+El backend del proyecto registra 14 commits durante el Sprint y el frontend 15, repartidos entre los cinco integrantes.
  
 Repositorio del backend: https://github.com/AstroBusTeam/AstroBusTeam-BackEnd
  
