@@ -11,7 +11,7 @@ Carrera de Ingeniería de Software<br><br><br>
 **NRC** 
 <br><br>8074<br>
 
-**Informe del Avance 02**
+**Informe del Trabajo Final**
 
 **Docente**
 <br><br>Sánchez Ponce, Alex Humberto <br>
@@ -57,7 +57,7 @@ Carrera de Ingeniería de Software<br><br><br>
 
   <br>Período 202620<br>
 
-  Octubre 2026
+  Noviembre 2026
 
 </div>
 
@@ -120,6 +120,20 @@ Carrera de Ingeniería de Software<br><br><br>
         En la entrega AV2 (Sprint 3) se desarrolló e implementó el backend de servicios (RESTful API) en C# / ASP.NET Core y Entity Framework Core con arquitectura DDD, conectando la base de datos relacional y documentando los endpoints con OpenAPI / Scalar. Se integró la Web App frontend en Vue.js con el backend desplegado, se registraron las entrevistas de validación con evaluaciones heurísticas de UX, y se publicaron las primeras versiones de los videos About-the-Product y About-the-Team.
         </td>
       </tr>
+       <tr>
+        <td>V4.0</td>
+        <td>25/11/2026</td>
+        <td>
+          Alvarado Millan, Boris<br>
+          Justo Yauricasa, Alexander Paolo<br>
+          Martinez Ramos, Bryan Felix<br>
+          Pillaca Gonzales, Andy Saúl<br>
+          Nawrocki Loureiro, Ian Andre
+        </td>
+        <td style="text-align: left;">
+          Se presenta el conjunto de documentos relacionados con la ejecución del Sprint 4, donde se detallan las actividades de planificación, la organización del Sprint Backlog y la asignación definitiva de tareas entre los integrantes del equipo. Asimismo, se describen los trabajos realizados para mejorar la estabilidad y optimizar el funcionamiento de la aplicación, junto con el desarrollo y las pruebas del mecanismo de autenticación mediante Identity and Access Management (IAM) y tokens JWT. También se incluye la actualización de la documentación técnica de los servicios REST. Finalmente, se recopilan las pruebas del correcto funcionamiento del entorno implementado, las correcciones aplicadas a partir de las observaciones de evaluaciones anteriores, los avances en la integración y finalización del producto, así como los indicadores de participación y trabajo colaborativo del equipo durante la etapa final del proyecto.
+        </td>
+      </tr>
     </tbody>
   </table>
 </div>
@@ -128,22 +142,25 @@ Carrera de Ingeniería de Software<br><br><br>
 
 - **URL del Repositorio de Documentación:** [https://github.com/AstroBusTeam/SecurityBus-730-AW](https://github.com/AstroBusTeam/SecurityBus-730-AW)
 - **URL del Repositorio de la Landing Page:** [https://github.com/AstroBusTeam/SecurityBus-landing-page-aw](https://github.com/AstroBusTeam/SecurityBus-landing-page-aw)
-- **Video Exposición AV1:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQBWWYW0HLvAR7IsSWMGshO4AY5_1aChVVogH80qgJEEdPw](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQBWWYW0HLvAR7IsSWMGshO4AY5_1aChVVogH80qgJEEdPw)
-- **Video Exposición TB1:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQCvxQWq90fWRIhlgpWOinmpAcg8GUGx2Qat4fDj3RE3LS4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQCvxQWq90fWRIhlgpWOinmpAcg8GUGx2Qat4fDj3RE3LS4)
-* **Video Exposición AV2:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQBa_Czfy7qkQ53j7oazM1cMAWQEZ7DQv0C4S-Iu3fzxI1Y](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQBa_Czfy7qkQ53j7oazM1cMAWQEZ7DQv0C4S-Iu3fzxI1Y)
-* **URL del Repositorio del Frontend:** [https://github.com/AstroBusTeam/AstroBusTeam-FrontEnd](https://github.com/AstroBusTeam/AstroBusTeam-FrontEnd)
-* **URL del Repositorio del Backend:** [https://github.com/AstroBusTeam/AstroBusTeam-BackEnd](https://github.com/AstroBusTeam/AstroBusTeam-BackEnd)
-* **URL del Frontend Desplegado:** [https://securitybus-730-aw-front-7bf31.firebaseapp.com/](https://securitybus-730-aw-front-7bf31.firebaseapp.com/)
-* **URL del Backend Desplegado(Scalar):** [https://securitybus-apg-api-hha7gwepbjhqg3b6.westus3-01.azurewebsites.net/scalar/](https://securitybus-apg-api-hha7gwepbjhqg3b6.westus3-01.azurewebsites.net/scalar/)
-* **URL del Fake API Desplegado:** [https://astro-bus-team-fake-api-aw-730.vercel.app/](https://astro-bus-team-fake-api-aw-730.vercel.app/)
-* **Video About The Team:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQCDzdRaUgjuR7_A6wLU2kzNAQOKhB_g4_Eb-bameeJIdE8](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQCDzdRaUgjuR7_A6wLU2kzNAQOKhB_g4_Eb-bameeJIdE8)
-* **Video About The Product:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQA75tEzboSwR77C6KPDJLSFAWWD6eJThvF8O-gdQ4l_BLI](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQA75tEzboSwR77C6KPDJLSFAWWD6eJThvF8O-gdQ4l_BLI)
+- **Video Exposición AV1:** [https://youtu.be/NsPdTsHTe4Q](https://youtu.be/NsPdTsHTe4Q)
+- **Video Exposición TB1:** [https://youtu.be/Wu_wtJqtCWE](https://youtu.be/Wu_wtJqtCWE)
+- **Video Exposición AV2:** [https://youtu.be/U0x57POIsGQ](https://youtu.be/U0x57POIsGQ)
+- **Video Exposición TB2:** [https://youtu.be/FjV4-fJD6sI](https://youtu.be/FjV4-fJD6sI)
+- **URL del Repositorio del Frontend:** [https://github.com/AstroBusTeam/AstroBusTeam-FrontEnd](https://github.com/AstroBusTeam/AstroBusTeam-FrontEnd)
+- **URL del Repositorio del Backend:** [https://github.com/AstroBusTeam/AstroBusTeam-BackEnd](https://github.com/AstroBusTeam/AstroBusTeam-BackEnd)
+- **URL del Landing Page desplegado en Github Pages**: [https://astrobusteam.github.io/SecurityBus-landing-page-aw/](https://astrobusteam.github.io/SecurityBus-landing-page-aw/)
+- **URL del Frontend Desplegado:** [https://securitybus-730-aw-front-7bf31.firebaseapp.com/](https://securitybus-730-aw-front-7bf31.firebaseapp.com/)
+- **URL del Backend Desplegado(Scalar):** [https://astrobus-oficial-api-apavhdhrg3c9cqdm.chilecentral-01.azurewebsites.net/scalar](https://astrobus-oficial-api-apavhdhrg3c9cqdm.chilecentral-01.azurewebsites.net/scalar)
+- **URL del Fake API Desplegado:** [https://astro-bus-team-fake-api-aw-730.vercel.app/](https://astro-bus-team-fake-api-aw-730.vercel.app/)
+- **Video About The Team:** [https://youtu.be/56sEjoQ08Gk](https://youtu.be/56sEjoQ08Gk)
+- **Video About The Product:** [https://youtu.be/kXPcDeqBa3o](https://youtu.be/kXPcDeqBa3o)
 
 ## Project Report Collaboration Insights
 
 - **AV1:** - [5.2.1.8. Team Collaboration Insights during Sprint](#5218-team-collaboration-insights-during-sprint)
 - **TB1:** - [5.2.2.8. Team Collaboration Insights during Sprint](#5228-team-collaboration-insights-during-sprint)
 - **AV2:** - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
+- **TB2:** - [5.2.4.8. Team Collaboration Insights during Sprint](#5248-team-collaboration-insights-during-sprint)
 ---
 
 ## Contenido
@@ -243,6 +260,15 @@ Carrera de Ingeniería de Software<br><br><br>
       - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5236-services-documentation-evidence-for-sprint-review)
       - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5237-software-deployment-evidence-for-sprint-review)
       - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
+    - [5.2.4. Sprint 4](#524-sprint-4)
+      - [5.2.4.1. Sprint Planning 4](#5241-sprint-planning-4)
+      - [5.2.4.2. Aspect Leaders and Collaborators](#5242-aspect-leaders-and-collaborators)
+      - [5.2.4.3. Sprint Backlog 4](#5243-sprint-backlog-4)
+      - [5.2.4.4. Development Evidence for Sprint Review](#5244-development-evidence-for-sprint-review)
+      - [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review)
+      - [5.2.4.6. Services Documentation Evidence for Sprint Review](#5246-services-documentation-evidence-for-sprint-review)
+      - [5.2.4.7. Software Deployment Evidence for Sprint Review](#5247-software-deployment-evidence-for-sprint-review)
+      - [5.2.4.8. Team Collaboration Insights during Sprint](#5248-team-collaboration-insights-during-sprint)
   - [5.3. Validation Interviews](#53-validation-interviews)
     - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
     - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
@@ -277,6 +303,8 @@ Carrera de Ingeniería de Software<br><br><br>
           Durante el Sprint 2 fortalecí mi capacidad de aportar al liderazgo compartido desde la calidad de los entregables del equipo, revisando la redacción, la ortografía y la coherencia de las secciones del informe y coordinando las correcciones con los responsables de cada parte. En el plano social, desarrollé la comunicación asertiva y la escucha activa, ya que aprendí a dar retroalimentación de forma respetuosa y a recibir las observaciones de los demás sin perder de vista el objetivo común. En las habilidades blandas, reforcé el pensamiento crítico, la atención al detalle y la responsabilidad, al comprender que cada sección depende de la coherencia entre todas las demás. En el plano técnico, amplié mi manejo de la documentación en Markdown, del control de cambios en GitHub mediante ramas y Pull Requests, y mi comprensión de cómo la arquitectura por bounded contexts (iam, operations, fleet y alerts) se refleja en el Sprint Planning y el Sprint Backlog.<br>
           AV2:
           Durante el Sprint 3 fortalecí mi capacidad de liderar de forma compartida desde la integración con el trabajo de los demás. Al subir el bounded context Shared mediante una rama y un Pull Request, y al restaurar el código original cuando el líder técnico lo pidió, desarrollé la comunicación asertiva y la capacidad de adaptación, entendiendo que la coherencia del backend importa más que mi propuesta individual. En las habilidades blandas, reforcé la responsabilidad y la disposición a corregir mi propio trabajo sin perder de vista el objetivo común. En el plano técnico, amplié mi manejo de GitFlow, de las ramas por bounded context y de los Pull Requests, y mi comprensión de cómo el contexto Shared (AppDbContext, repositorio base y Unit of Work) sostiene a los demás contextos del backend. Además, al documentar con comentarios partes del frontend, mejoré mi lectura del código escrito por otros integrantes.<br>
+          TB2:
+          Durante esta etapa fortalecí mi capacidad de aportar al liderazgo compartido desde la consolidación y el cierre de las evidencias del equipo. Reemplacé los enlaces de video alojados en SharePoint por enlaces de YouTube en el README (los videos de ejecución del AV2, los prototipos de escritorio y móvil, About the Team, About the Product y la exposición del AV2), de modo que cualquier revisor pueda abrirlos sin depender de permisos de acceso. También documenté con comentarios la lógica de negocio del backend (la escalada de alertas a crítica al agotar los intentos y la regla de una sola asignación activa por conductor y vehículo) y del frontend (los umbrales de la política de velocidad y el cálculo del puntaje de conducción), con commits pequeños en la rama develop. En el plano social, desarrollé la coordinación y la comunicación con mis compañeros, al atender lo que el equipo pidió que se dejara documentado. En las habilidades blandas, reforcé la responsabilidad, la atención al detalle y la disposición a cerrar pendientes sin esperar a que otro los haga. En el plano técnico, amplié mi lectura de código escrito por otros integrantes y mi manejo del flujo de ramas y commits en GitHub.<br>          
           <b>Justo Yauricasa, Alexander Paolo</b>
           AV1:
           Durante el desarrollo del proyecto, el equipo distribuyó responsabilidades de forma coordinada para abordar las distintas secciones del informe y la Landing Page de SafeBus. Este proceso me permitió fortalecer mi capacidad de **trabajo en equipo y comunicación**, ya que mientras yo elaboraba los artefactos de análisis de usuarios y el diseño UX/UI, otros integrantes avanzaban en paralelo con la arquitectura del sistema y la documentación de los bounded contexts, lo que exigió mantener un intercambio constante de información. Las decisiones sobre la estructura del informe, los lineamientos de diseño y el contenido de la Landing Page se tomaron de manera conjunta, y aprendí a **escuchar otras opiniones, negociar acuerdos y asumir la responsabilidad de mi área** sin perder de vista la coherencia del producto final.<br>
@@ -284,6 +312,8 @@ Carrera de Ingeniería de Software<br><br><br>
           Durante el Sprint 2, el equipo mantuvo un liderazgo compartido mediante la asignación de bounded contexts y módulos independientes del frontend de SafeBus. En esta etapa desarrollé **liderazgo, autonomía y organización del trabajo**, al encargarme de los módulos asignados y coordinar con mis compañeros mediante ramas de trabajo y Pull Requests para mantener la compatibilidad entre las partes del frontend. Además, fortalecí mi **capacidad de colaboración y de toma de decisiones en equipo** al acordar en conjunto la integración con la Fake API, los componentes compartidos y el despliegue de la solución. Con ello comprendí que cada integrante puede ejercer liderazgo en su propio dominio y que, gracias a la confianza y la responsabilidad compartida, el equipo logró transformar los diseños de las iteraciones anteriores en una primera versión funcional de la Web Application.<br>
           AV2:
           Durante el desarrollo del Sprint 3, fortalecí mi capacidad de trabajo en equipo y de liderazgo compartido al asumir el desarrollo del bounded context Operations en el backend, responsable de los turnos del servicio, como la apertura de un servicio y el historial de turnos. Al trabajar un módulo que depende de otros contextos, como conductores, vehículos y asignaciones, desarrollé la comunicación y la coordinación con mis compañeros para acordar criterios comunes, compartir avances y asegurar que las distintas partes del backend se integraran de forma consistente. Esta experiencia me permitió reforzar mi responsabilidad y mi capacidad de adaptación, ya que comprendí que la coherencia del sistema completo es más importante que mi implementación individual y que debía estar dispuesto a ajustar mi trabajo cuando el equipo lo requería. Además, aprendí que liderar no consiste solo en dirigir, sino en responsabilizarse del propio módulo, apoyar a los demás y aportar al cumplimiento de los objetivos del equipo. En el plano técnico, amplié mi manejo de C#, ASP.NET Core y de la arquitectura basada en Domain-Driven Design.
+          <br>TB2:
+          Durante esta etapa fortalecí mi aporte al liderazgo compartido desde la revisión del código del equipo, analizando el backend y el frontend de SecurityBus para identificar las partes cuya lógica no era evidente y los riesgos que convenía comunicar antes del cierre. Ademas,desarrollé la comunicación escrita orientada a los demás, señalando los riesgos sin culpar a quienes escribieron el código. En las habilidades blandas, reforcé el pensamiento crítico y la atención al detalle. En el plano técnico, profundicé mi comprensión de cómo se conectan las reglas del backend en C# con el comportamiento de la aplicación en Vue.js.<br>
           <br>
           <b>Martinez Ramos, Bryan Felix</b><br>
           AV1:
@@ -294,6 +324,8 @@ Carrera de Ingeniería de Software<br><br><br>
           En el Sprint 2 desarrollé habilidades que me permiten aportar al liderazgo compartido mediante la organización del trabajo colectivo, actualizando el tablero de Trello con las historias de usuario y las Technical Stories del Sprint Backlog 2, con su responsable y su estado. En el plano social, fortalecí la coordinación con mis compañeros y la transparencia en la comunicación, entendiendo que cada integrante necesita ver con claridad qué le corresponde y cómo avanzan los demás. En las habilidades blandas, reforcé la proactividad, la disciplina y la gestión del tiempo, porque mantener el seguimiento actualizado exige constancia. En el plano técnico, profundicé en la gestión ágil con tableros de Trello, aprendiendo a vincular historias de usuario, Technical Stories, tareas y responsables, y a leer estimaciones y prioridades para entender qué aspecto lidera cada integrante dentro de la matriz de líderes y colaboradores.
           AV2:
           Durante el desarrollo del Sprint 3 del proyecto SecurityBus, fortalecí mis habilidades de trabajo en equipo mediante una participación activa y constante en las diferentes actividades del proyecto. Colaboré con mis compañeros en la edición y mejora del código, brindando apoyo en la resolución de inconvenientes, realización de pruebas y desarrollo de funcionalidades de la aplicación. Asimismo, participé en la elaboración de materiales audiovisuales, como el video *About the Project*, y en la realización de entrevistas y validaciones con usuarios, contribuyendo a recopilar información relevante para evaluar y mejorar la solución propuesta. Durante este proceso, comprendí la importancia de mantener una comunicación clara y constante entre los integrantes del equipo, ya que permitió coordinar actividades, compartir avances, resolver dudas y brindar apoyo cuando fuera necesario. Esta experiencia me permitió fortalecer mis habilidades de comunicación, cooperación, responsabilidad y adaptación, comprendiendo que la participación y el compromiso de cada integrante son fundamentales para mantener un ambiente de trabajo colaborativo y alcanzar los objetivos establecidos.
+          TB2:
+          Durante esta etapa fortalecí mi capacidad de aportar al liderazgo compartido mediante la revisión y documentación del código fuente del frontend y backend de SecurityBus. Atendiendo las necesidades del equipo, incorporé comentarios relevantes sobre la configuración de la aplicación, la gestión de flotas, la autenticación de usuarios, la persistencia de datos y las validaciones de negocio, respetando el trabajo previo de mis compañeros. Asimismo, actualicé los enlaces del video About the Product en el informe para mantener la consistencia de las evidencias del proyecto. En el plano social, reforcé la comunicación y la coordinación con los integrantes del equipo. En las habilidades blandas, desarrollé la responsabilidad, la iniciativa, el pensamiento crítico y la atención al detalle. En el plano técnico, fortalecí mi comprensión del código desarrollado en Vue.js y C#, así como el manejo de GitHub mediante commits convencionales en la rama develop, contribuyendo al cumplimiento de los objetivos y al cierre de los entregables del equipo.
           <br><b>Pillaca Gonzales, Andy Saúl</b><br>
           AV1:
           Durante el desarrollo del proyecto, participé en el análisis de usuarios mediante la elaboración de User Personas, User Task Matrix, User Journey Mapping y Empathy Mapping, permitiendo identificar sus principales necesidades, actividades y experiencias. También participé en el diseño UX/UI de SecurityBus, desarrollando las Style Guidelines, la Information Architecture y el diseño de la Landing Page mediante wireframes y mock-ups.
@@ -302,6 +334,8 @@ Carrera de Ingeniería de Software<br><br><br>
           Durante el Sprint 2, participé activamente en la implementación de la Web Application de SecurityBus, trabajando principalmente en los bounded contexts y módulos de Shared, Alerts y Operations del frontend. Desarrollé e integré funcionalidades relacionadas con la gestión y visualización de alertas, operaciones del sistema y componentes compartidos, coordinando los cambios con los demás integrantes mediante ramas de trabajo y Pull Requests. Asimismo, participé en la integración del frontend con la Fake API RESTful, permitiendo que las funcionalidades implementadas trabajaran con datos dinámicos y una estructura de endpoints definida para el proyecto. También contribuí en el proceso de despliegue de la solución, participando en la publicación del frontend mediante Firebase Hosting y de la Fake API mediante Vercel. Estas actividades requirieron coordinación con los integrantes responsables de otros bounded contexts y permitieron avanzar de manera paralela en la implementación de la aplicación, manteniendo una integración consistente entre los diferentes módulos.<br>
           AV2:
           Durante el desarrollo del Sprint 3, fortalecí mi capacidad para trabajar en equipo y ejercer un liderazgo compartido mediante mi participación en la organización y estructuración del backend de SecurityBus. Al asumir responsabilidades relacionadas con el bounded context Alerts, la internacionalización y la configuración de aspectos fundamentales del proyecto, desarrollé habilidades técnicas en C# y ASP.NET Core, así como una mayor comprensión de la arquitectura basada en Domain-Driven Design. Asimismo, la coordinación con los demás integrantes fue importante para mantener criterios de implementación consistentes y facilitar la integración de los distintos bounded contexts. Esta experiencia me permitió mejorar mi capacidad para comunicar decisiones técnicas, compartir avances, resolver inconvenientes y asumir responsabilidades dentro del desarrollo colectivo. De esta manera, comprendí que el liderazgo no consiste únicamente en dirigir actividades, sino también en aportar conocimientos, apoyar el trabajo de los demás y contribuir conjuntamente al cumplimiento de los objetivos del equipo.<br>
+          TB2:
+          Durante el Sprint 4 lideré el aspecto de autenticación del frontend y el despliegue. Implementé el acceso de la empresa, la sesión, la guardia de rutas por rol y el interceptor que envía el token en cada petición y cierra la sesión ante una respuesta 401, y coordiné con el responsable de IAM el formato de las respuestas para integrarlas sin reprocesos. En lo social, desarrollé la comunicación técnica al documentar el despliegue en una guía que otro integrante pudiera seguir por su cuenta. En las habilidades blandas, reforcé la resolución de problemas, por ejemplo al diagnosticar un bloqueo de CORS entre Firebase y Azure. En el plano técnico, amplié mi manejo de guardias de navegación en Vue Router, de interceptores de Axios y de la configuración de Azure por variables de entorno.<br>
           <b>Nawrocki Loureiro, Ian Andre</b><br>
           AV1:
           Contribuí al liderazgo compartido del equipo participando en la especificación de requerimientos, redactando gran parte de las 50 User Stories con sus criterios de aceptación y coordinando la elaboración de los Impact Maps que conectan los objetivos del negocio con el backlog. Además, lideré el diseño de la arquitectura de software del producto, identificando los bounded contexts mediante Domain-Driven Design y elaborando el Design-Level EventStorming junto con los diagramas de Contexto y Contenedores (C4), y apoyé el registro de entrevistas y la documentación de los perfiles del equipo, manteniendo comunicación constante con mis compañeros para alinear el avance del proyecto. <br>
@@ -309,6 +343,8 @@ Carrera de Ingeniería de Software<br><br><br>
           Durante el Sprint 2 fortalecí mi aporte al liderazgo compartido desde la validación de los servicios que construyó el equipo, ejecutando pruebas sobre los siete recursos de la Fake API y comunicando los resultados a los responsables. En el plano social, desarrollé la comunicación clara de hallazgos técnicos, aprendiendo a explicarlos de forma comprensible para quienes desarrollaron la API y para quienes redactaron el informe. En las habilidades blandas, reforcé el pensamiento analítico, la atención al detalle y la responsabilidad, pues una validación solo es útil cuando se revisan todos los casos, incluidos los de error. En el plano técnico, amplié mi conocimiento práctico de servicios REST, verbos HTTP, códigos de estado y recursos de una API simulada con json-server, además del uso de scripts en Node.js para comprobar endpoints de manera automática y repetible.<br>
           AV2:
           Durante el Sprint 3 fortalecí mi aporte al liderazgo compartido al asumir como líder el bounded context IAM del backend, encargado de verificar la identidad del conductor antes de que inicie su servicio. Implementé el comando y el servicio de verificación, el objeto de valor EmployeeCode y el AuthenticationController, que valida que el conductor exista, esté activo y tenga una unidad asignada. Como esta verificación depende de la información de Fleet, la consulté a través de la capa anticorrupción de ese contexto, respetando el trabajo de su responsable y sin acoplar ambos modelos. En el plano social, desarrollé la capacidad de acordar con mis compañeros contratos claros entre bounded contexts, ya que el flujo del conductor depende de que este servicio responda de forma consistente. En las habilidades blandas, reforcé la responsabilidad y la autonomía para llevar una funcionalidad de principio a fin dentro del Sprint. En el plano técnico, consolidé mi manejo de C# con ASP.NET Core y de los patrones de Domain-Driven Design, como comandos, servicios de aplicación, objetos de valor, controladores REST y la comunicación entre contextos mediante fachadas.<br>
+          TB2:
+          Durante esta etapa fortalecí mi aporte al liderazgo compartido desde la documentación del código del equipo, para que el backend y el frontend puedan mantenerse sin depender de quien escribió cada parte. En el backend, documenté con comentarios reglas de negocio de los contextos IAM, Fleet, Operations y Alerts: que un usuario inexistente y una contraseña incorrecta devuelvan el mismo error para no revelar qué usuarios existen, que el conductor solo pueda verificar su identidad si tiene una asignación activa, que un turno terminado no pueda volver a activarse y que la prioridad de una entrega se normalice antes de validarla. En el frontend, documenté el módulo Operations (la simulación del turno en el store, la entidad Shift, la política de velocidad y las vistas del dashboard, el mapa del servicio, los indicadores de impacto y el historial de turnos), además de las vistas de detalle de alerta, centro de control e inicio de sesión del personal, y los componentes compartidos del mapa de la flota y el layout. Este trabajo complementó los comentarios que otros integrantes agregaron en paralelo a sus propios contextos. En el plano social, desarrollé la comunicación escrita pensada en los demás, explicando el porqué de cada decisión y no solo lo que hace el código. En las habilidades blandas, reforcé la responsabilidad y la atención al detalle. En el plano técnico, profundicé mi comprensión de cómo las reglas del dominio se expresan en los agregados y servicios de aplicación en C# con ASP.NET Core, y en el store y las vistas de Vue.js.<br>
         </td>
         <td valign="top">
         <br>AV1:<br> 
@@ -329,13 +365,16 @@ Carrera de Ingeniería de Software<br><br><br>
           El Sprint 2 me permitió desarrollar habilidades que contribuyen a un entorno de trabajo colaborativo e inclusivo. Como habilidad social, fortalecí la empatía y la comunicación respetuosa, comprendiendo que las observaciones deben presentarse de modo que motiven a mis compañeros y no los desanimen. Como habilidades blandas, mejoré la organización de mi tiempo, la responsabilidad frente a los plazos y la disciplina para cumplir los compromisos acordados con el equipo. Como habilidad técnica, afiancé mi comprensión de cómo se estructura un Sprint, desde el Sprint Goal y la velocidad estimada hasta la relación entre historias de usuario, Technical Stories y tareas con su responsable y estado. Esto me ayudó a entender cómo una meta bien definida orienta el trabajo del equipo hacia el cumplimiento de los objetivos.<br>
           AV2:
           El Sprint 3 me permitió desarrollar habilidades para crear un entorno colaborativo e inclusivo y cumplir los objetivos del equipo. Como habilidad social, practiqué la empatía y la escucha activa al entrevistar a un representante de una empresa de transporte y a un conductor, adaptando el trato a cada perfil para que se sintieran cómodos al probar la aplicación. Como habilidades blandas, mejoré la planificación de mi tiempo y la responsabilidad con los plazos acordados con el equipo, coordinando la realización de las entrevistas, su registro y su entrega. Como habilidad técnica, aprendí a seguir un guion de validación común para obtener resultados comparables entre entrevistados, a sintetizar las respuestas de los usuarios en un registro del informe y a identificar problemas de usabilidad a partir de lo que los usuarios hacían en la aplicación.<br>
+          TB2:
+          En esta etapa contribuí a un entorno colaborativo cumpliendo los compromisos acordados con el equipo antes del cierre de la entrega. Como habilidad social, practiqué la colaboración y el apoyo mutuo al hacerme cargo de pendientes de documentación que facilitan el trabajo y la revisión de todos. Como habilidades blandas, mejoré la organización de mi tiempo y la responsabilidad con los plazos, dividiendo el trabajo en tareas pequeñas y verificables (la corrección de cada enlace de video y cada comentario de código en su propio commit). Como habilidad técnica, afiancé mi comprensión de las reglas de negocio del sistema (escalamiento de alertas, asignaciones únicas de conductor y vehículo, política de velocidad y puntaje de conducción) y de cómo documentarlas en el código para que el equipo pueda mantenerlas.<br>          
           <b>Justo Yauricasa, Alexander Paolo</b>
           AV1:
           Durante el Sprint 1, contribuí a crear un entorno de trabajo colaborativo e inclusivo al participar en la definición de las convenciones de documentación, la distribución de las secciones del informe y los acuerdos para la elaboración de la Landing Page de SafeBus. Estas decisiones se tomaron en conjunto con el equipo, de modo que todos los integrantes pudieran aportar y trabajar de forma autónoma dentro de un marco común. Además, establecí metas y planifiqué tareas junto con el equipo en el Sprint 1, participando en la elaboración del Sprint Planning y del Sprint Backlog. Esto permitió un avance ordenado y el cumplimiento de los entregables establecidos para la primera entrega.<br>
           TB1:
           Durante el Sprint 2, el equipo consolidó un entorno colaborativo e inclusivo, en el que cada integrante tuvo claridad sobre sus responsabilidades en el desarrollo del frontend de SafeBus. Participé en la planificación del Sprint definiendo las tareas de los módulos que me correspondían y estableciendo metas alcanzables, alineadas con los objetivos del Sprint Backlog. Para dar seguimiento al avance, realizamos revisiones periódicas que permitieron identificar bloqueos a tiempo y redistribuir esfuerzos cuando fue necesario, de modo que nadie quedara rezagado. Además, integramos los aportes individuales mediante ramas específicas y Pull Requests, de manera que el trabajo de cada integrante fuera revisado y validado antes de incorporarse a la rama principal, lo que promovió la calidad y la responsabilidad compartida. Al cierre del Sprint, cumplimos los objetivos establecidos y entregamos una primera versión funcional de la Web Application de SafeBus, con sus módulos integrados y desplegados.<br>
           AV2:
-          Durante el Sprint 3, el equipo trabajó de forma colaborativa para implementar el backend, integrar los servicios con la aplicación web y validar la solución con usuarios, y yo contribuí a ese entorno asumiendo el desarrollo del bounded context Operations. Como habilidad social, reforcé la comunicación constante y el respeto por las ideas de mis compañeros, coordinando con quienes trabajaban en contextos relacionados, como conductores, vehículos y asignaciones, para acordar criterios comunes y mantener un ambiente de trabajo inclusivo donde cada integrante pudiera aportar. Como habilidades blandas, mejoré mi planificación y mi responsabilidad al dividir mi módulo en tareas, establecer metas dentro del Sprint Backlog y cumplir con los plazos acordados, apoyando además el avance paralelo del resto del equipo. Como habilidad técnica, amplié mi manejo de C# y ASP.NET Core, y mi comprensión de la arquitectura basada en Domain-Driven Design al implementar la gestión de los turnos del servicio. Como resultado del trabajo conjunto, el backend quedó implementado y desplegado, la aplicación web se integró con los servicios reales, los servicios quedaron documentados y se cumplieron los principales objetivos de la entrega AV2.<br>
+          Durante el Sprint 3, el equipo trabajó de forma colaborativa para implementar el backend, integrar los servicios con la aplicación web y validar la solución con usuarios, y yo contribuí a ese entorno asumiendo el desarrollo del bounded context Operations. Como habilidad social, reforcé la comunicación constante y el respeto por las ideas de mis compañeros, coordinando con quienes trabajaban en contextos relacionados, como conductores, vehículos y asignaciones, para acordar criterios comunes y mantener un ambiente de trabajo inclusivo donde cada integrante pudiera aportar. Como habilidades blandas, mejoré mi planificación y mi responsabilidad al dividir mi módulo en tareas, establecer metas dentro del Sprint Backlog y cumplir con los plazos acordados, apoyando además el avance paralelo del resto del equipo. Como habilidad técnica, amplié mi manejo de C# y ASP.NET Core, y mi comprensión de la arquitectura basada en Domain-Driven Design al implementar la gestión de los turnos del servicio. Como resultado del trabajo conjunto, el backend quedó implementado y desplegado, la aplicación web se integró con los servicios reales, los servicios quedaron documentados y se cumplieron los principales objetivos de la entrega AV2.<br>    TB2:
+          En esta etapa contribuí a un entorno colaborativo dejando el código más fácil de mantener para todo el equipo antes del cierre de la entrega. Como habilidad social, practiqué la colaboración al documentar archivos escritos por mis compañeros explicando el porqué de cada decisión sin modificar su comportamiento. Además, mejoré la planificación de mi tiempo y la organización: primero revisé el proyecto completo, luego prioricé las partes con más riesgo, para facilitar su revisión e integración. Como habilidad técnica, afiancé mi comprensión de decisiones de diseño que no se ven a simple vista.<br>
           <b>Martinez Ramos, Bryan Felix</b><br>
           AV1:
           Participé activamente en la organización y planificación de las actividades del equipo, colaborando en el Sprint Planning 1, Sprint Backlog 1 y la recopilacion de evidencias de aportes de los miembros. Asimismo. Durante el desarrollo de la Landing Page de SecurityBus, contribuí en la recopilación de las secciones Hero,funcionalidades,estadisticas,diseño, coordinando mis aportes con los demás integrantes mediante el uso de GitHub, ramas y commits. De esta manera, cumplí con las actividades asignadas y contribuí al avance conjunto de los objetivos establecidos para el proyecto.
@@ -343,6 +382,8 @@ Carrera de Ingeniería de Software<br><br><br>
           Mi participación en el Sprint 2 me permitió consolidar competencias para planificar y dar seguimiento a los objetivos del equipo. Como habilidad social, mejoré mi capacidad de trabajo colaborativo transparente, procurando que todos los integrantes pudieran consultar sus tareas, estimaciones y estados sin depender de explicaciones adicionales. Como habilidades blandas, desarrollé la organización, la responsabilidad y la gestión del tiempo, al comprender que los plazos del Sprint exigen revisar el avance con regularidad. Como habilidad técnica, afiancé el uso de herramientas de gestión ágil para convertir una meta general, como la del Sprint 2, en tareas concretas con estimación en horas, y para verificar que el avance de cada una se mantenga alineado con el Sprint Backlog.
           AV2:
           Durante el desarrollo del Sprint 3 del proyecto SecurityBus, fortalecí mis habilidades para contribuir a un entorno de trabajo colaborativo, participando activamente en las diferentes actividades y apoyando a mis compañeros para alcanzar los objetivos establecidos. Como habilidad social, reforcé la comunicación constante, la escucha activa y el respeto por las opiniones de los demás integrantes, comprendiendo que una buena coordinación permite resolver inconvenientes, compartir ideas y mantener un ambiente de trabajo inclusivo. Como habilidades blandas, mejoré mi organización, responsabilidad y gestión del tiempo al participar en la edición de código, las pruebas de la aplicación, la elaboración de videos y la realización de entrevistas y validaciones con usuarios, procurando cumplir con las tareas y los plazos acordados. Como habilidad técnica, fortalecí mis conocimientos en el desarrollo y evaluación de aplicaciones, así como en el seguimiento de actividades y la identificación de mejoras a partir de las pruebas realizadas. Esta experiencia me permitió comprender que la comunicación, la planificación y el apoyo mutuo son fundamentales para mantener un trabajo organizado y contribuir al cumplimiento de los objetivos del equipo.<br>
+          TB2:
+          Durante esta etapa contribuí a mantener un entorno colaborativo mediante el cumplimiento de las tareas de documentación acordadas con el equipo para el cierre del proyecto SecurityBus. Como habilidad social, fortalecí la colaboración y el respeto por el trabajo de mis compañeros, revisando sus aportes e incorporando comentarios complementarios sin modificar la lógica ni la documentación existente. Como habilidades blandas, reforcé la organización de mi tiempo, la planificación de tareas y la responsabilidad con los plazos establecidos. Como habilidad técnica, amplié mi comprensión de la gestión de sesiones, la sincronización de datos, las restricciones de persistencia y las validaciones de negocio. Asimismo, actualicé los enlaces del video About the Product en el informe, contribuyendo al cumplimiento de los objetivos establecidos para la entrega final y facilitando la revisión y el mantenimiento del proyecto.
           <br><b>Pillaca Gonzales, Andy Saúl</b><br>
           AV1:
           Organicé y documenté diferentes evidencias de la landing page, ademas de haber recopilado las evidencias de la participacion de todos los miembros del equipo,tambien colabore y apoye en la elaboración del Sprint Planning 1, Sprint Backlog 1, Durante la recopilacion de evidencia de la Landing Page de SecurityBus, contribuí recopilando los estilos de las secciones Features, How It Works, Plans, About y Gallery, coordinando mis aportes con los demás integrantes mediante el uso de GitHub, ramas y commits. De esta manera, cumplí con las actividades asignadas y contribuí al avance conjunto de los objetivos establecidos para el proyecto <br>
@@ -350,6 +391,8 @@ Carrera de Ingeniería de Software<br><br><br>
           Durante el Sprint 2, el equipo fortaleció el liderazgo compartido mediante la distribución de responsabilidades por funcionalidades y bounded contexts, permitiendo que los integrantes trabajaran en paralelo y posteriormente integraran sus avances mediante GitFlow y Pull Requests. La implementación de los módulos del frontend, la integración con la Fake API y el despliegue de los servicios requirieron coordinación constante entre los miembros para mantener la compatibilidad entre las diferentes partes de la solución. De esta manera, el equipo logró transformar los diseños y requerimientos definidos en iteraciones anteriores en una primera versión funcional de la Web Application de SecurityBus. El uso de ramas independientes y revisiones mediante Pull Requests facilitó la toma de decisiones conjunta, la integración de los aportes individuales y el cumplimiento de los objetivos establecidos para el Sprint. La evidencia del Sprint registra ramas específicas para IAM, Fleet, Operations, Alerts y Shared, mostrando una implementación distribuida entre los integrantes.<br>
           AV2:
           Durante el Sprint 3, desarrollé habilidades de planificación, organización y colaboración al participar en la implementación y puesta en funcionamiento de los componentes del backend de SecurityBus. La asignación de responsabilidades por bounded contexts me permitió organizar mis actividades, priorizar tareas y coordinar mis avances con las necesidades de integración del proyecto. Particularmente, al trabajar en la internacionalización, la configuración de la conexión a la base de datos y el despliegue del backend, adquirí experiencia en la resolución de problemas técnicos y en la adaptación de los componentes para su funcionamiento conjunto. Además, el uso de GitHub, GitFlow y Pull Requests reforzó mis habilidades para gestionar cambios, mantener una comunicación técnica clara y respetar el trabajo realizado por los demás integrantes. Estas actividades me permitieron comprender la importancia de mantener un entorno de trabajo organizado, participativo e inclusivo, donde la colaboración y el compromiso individual contribuyen al cumplimiento de las metas comunes. Como resultado, fortalecí tanto mis competencias técnicas como mi capacidad para gestionar responsabilidades y trabajar de manera coordinada en un proyecto de desarrollo de software.<br>
+          TB2:
+          Durante el Sprint 4 contribuí a un entorno colaborativo y cumplí los objetivos del equipo al documentar el proceso de despliegue en una guía paso a paso, con la que cualquier integrante puede reproducirlo en su propia suscripción y conectarse a la base de datos desde MySQL Workbench. Como habilidad social, practiqué la paciencia y la claridad al explicar el proceso a quienes no lo habían realizado. Como habilidades blandas, mejoré la planificación y la organización de mi tiempo al coordinar el redespliegue con el avance de los demás aspectos. Como habilidad técnica, afiancé el despliegue de aplicaciones .NET en Azure y la publicación del frontend en Firebase Hosting.<br>
           <b>Nawrocki Loureiro, Ian Andre</b><br>
           AV1:
           Planifiqué y documenté el backlog del producto priorizando las User Stories según las épicas definidas, y estructuré los Impact Maps para vincular cada objetivo de negocio con sus entregables. Organicé la refactorización de la documentación del repositorio para mantenerla clara y consistente entre capítulos, registré una entrevista adicional para enriquecer el Needfinding, y diseñé la arquitectura orientada al dominio (EventStorming de diseño y diagramas C4) cumpliendo con los plazos acordados con el equipo, fomentando un ambiente de trabajo donde cada avance quedaba documentado y disponible para todos.
@@ -357,6 +400,8 @@ Carrera de Ingeniería de Software<br><br><br>
           El Sprint 2 me permitió desarrollar competencias para contribuir al cumplimiento de las metas del equipo. Como habilidad social, fortalecí la colaboración con los compañeros responsables de la API y del frontend, entendiendo que la calidad de un servicio se construye entre quienes lo desarrollan y quienes lo verifican. Como habilidades blandas, desarrollé el compromiso con los plazos y la responsabilidad de confirmar que cada servicio técnico estuviera listo para su revisión. Como habilidad técnica, afiancé la capacidad de relacionar las Technical Stories del Sprint Backlog con los endpoints que las implementan, y de comprobar mediante 29 pruebas sobre los siete recursos que los resultados coincidan con lo documentado.<br>
           AV2:
           El Sprint 3 me permitió desarrollar competencias para crear un entorno colaborativo y cumplir los objetivos del equipo. Como habilidad social, fortalecí la colaboración al documentar con comentarios los módulos IAM, Fleet y Alerts del frontend y el adaptador backend-adapter.js, de modo que mis compañeros pudieran comprender el código durante la integración con el backend. Asimismo, practiqué la empatía y la escucha activa al realizar una entrevista de validación con el dueño de una empresa de transporte, cuyas observaciones sobre la información de las alertas, las falsas alarmas y los factores de adopción aportan a las mejoras del producto. Como habilidades blandas, desarrollé la planificación y el compromiso con los plazos al completar la tarea T28 del Sprint Backlog 3, trabajando en la rama feat/iam para integrarla a develop sin interferir con el avance de los demás. Como habilidad técnica, afiancé el trabajo con GitFlow y comprendí cómo el adaptador del frontend traduce el modelo del backend para que la aplicación web opere sobre los servicios reales.<br>
+          TB2:
+          En esta etapa contribuí a un entorno colaborativo dejando el código más fácil de entender para todo el equipo antes del cierre de la entrega. Como habilidad social, practiqué la colaboración al documentar archivos desarrollados por mis compañeros, como las vistas de Operations, el detalle de alertas y el mapa de la flota, respetando su trabajo y explicando su lógica sin modificar su comportamiento. Como habilidades blandas, mejoré la planificación de mi tiempo al dividir el trabajo en commits pequeños y separados por tema (en el backend, el manejo de errores del inicio de sesión, la verificación del conductor, los modelos de usuario y vehículo, y la normalización de prioridades; en el frontend, la lógica de turnos, las rutas y vistas de Operations y los componentes de Alerts, Fleet, IAM y Shared), lo que facilitó su revisión e integración en la rama develop. Como habilidad técnica, afiancé mi comprensión de decisiones de diseño que no son evidentes al leer el código, como no revelar en el inicio de sesión qué usuarios existen, actualizar la última posición de un vehículo solo cuando cambian sus coordenadas y excluir al propio usuario al validar que su nombre sea único, y aprendí a documentarlas para que el equipo pueda mantenerlas en futuras iteraciones.<br>
         </td>
         <td valign="top">
         <br>AV1:<br>
@@ -820,9 +865,7 @@ User: Conductores de transporte público
 - Duración: 7:20
 
 Link:<br>
-[https://upcedupe-my.sharepoint.com/personal/u202418823_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202418823%5Fupc%5Fedu%5Fpe%2FDocuments%2FSecurity%20Bus%2FU202418823%5FConductor%5FDiego%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E7a646787%2D9374%2D44ab%2D9528%2D0eb31fcb2c93](https://upcedupe-my.sharepoint.com/personal/u202418823_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202418823%5Fupc%5Fedu%5Fpe%2FDocuments%2FSecurity%20Bus%2FU202418823%5FConductor%5FDiego%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E7a646787%2D9374%2D44ab%2D9528%2D0eb31fcb2c93)
-
----
+[https://youtu.be/8EW6sGKNqbM](https://youtu.be/8EW6sGKNqbM)
 
 **Resumen:**<br>
 
@@ -830,7 +873,7 @@ El entrevistado Diego, de 30 años, es conductor de transporte público. Su labo
 
 Actualmente, para gestionar emergencias o accidentes, su primer canal de comunicación es la llamada telefónica hacia la empresa que lo contrata, recurriendo como alternativas secundarias a servicios municipales o al contacto con familiares y amigos. Frente a la propuesta de soluciones tecnológicas, demuestra una actitud altamente receptiva hacia un sistema de seguridad y seguimiento. Destaca que herramientas como un botón de pánico silencioso, el monitoreo en tiempo real (integrado al vehículo para detectar desvíos de ruta) y la transmisión de audio y video en vivo son funcionalidades clave. Para él, estas opciones le brindarían el respaldo de no sentirse solo, permitiendo a la central deducir anomalías y enviar asistencia rápida (como grúas o auxilio mecánico). Finalmente, enfatiza que cualquier aplicación enfocada en el conductor debe priorizar la accesibilidad, exigiendo una interfaz directa con un botón de alerta en la pantalla principal para responder en cuestión de segundos ante un evento crítico.<br>
 
----
+
 
 **Evidencia:**<br>
 
@@ -848,15 +891,13 @@ Actualmente, para gestionar emergencias o accidentes, su primer canal de comunic
 - Duración: 5:30
 
 Link:<br>
-[https://upcedupe-my.sharepoint.com/:v:/g/personal/u20191c054_upc_edu_pe/IQCafsY8x7sOSqukvMmXMFyoAVl7C4qydnHb8NbOpXa81b4?e=wgnskb&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20191c054_upc_edu_pe/IQCafsY8x7sOSqukvMmXMFyoAVl7C4qydnHb8NbOpXa81b4?e=wgnskb&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+[https://youtu.be/qDU_hzA5RSE](https://youtu.be/qDU_hzA5RSE) 
 
----
 
 **Resumen:**<br>
 
 El entrevistado Renzo, conductor de transporte público, indica que no ha presenciado directamente incidentes de inseguridad recientemente, pero sí conoce casos de compañeros de su misma empresa que han recibido notas y mensajes extorsivos. Frente a una emergencia, espera que su empresa aplique planes de contingencia y se coordine activamente con la policía para resguardar la vida del personal. Identifica la noche y los trayectos de retorno —cuando hay menor afluencia de pasajeros y calles más despejadas— como los momentos de mayor riesgo para sufrir asaltos o atentados. Asimismo, señala que la principal dificultad para comunicarse durante el manejo es la imposibilidad de manipular el celular mientras conduce debido al tráfico y al control por cámaras. Ante esto, valora positivamente un botón de pánico silencioso y el rastreo por ubicación en tiempo real, ya que permitirían a la empresa detectar anomalías —como la falta de movimiento— y enviar auxilio de forma rápida y sencilla sin necesidad de realizar llamadas.<br>
 
----
 
 **Evidencia:**<br>
 
@@ -874,9 +915,8 @@ El entrevistado Renzo, conductor de transporte público, indica que no ha presen
 - Duración: 8:56
 
 Link:<br>
-[https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQCwl8UgRY7sT67ipDf8i4CMAevjO6BK_gkIuROOGWtTEqE?e=rE1L6A](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQCwl8UgRY7sT67ipDf8i4CMAevjO6BK_gkIuROOGWtTEqE?e=rE1L6A)
+[https://youtu.be/O86fAHGv5I0](https://youtu.be/O86fAHGv5I0) 
 
----
 
 **Resumen:**<br>
 
@@ -884,7 +924,6 @@ La entrevistada Janet tiene 53 años, trabaja para una empresa de transporte pub
 
 Cuando sucede alguna emergencia o accidente ya que no tiene un sistema que le permita actual de inmediato debe esperar que el evento pase y recién poder pedir ayuda, la cual muchas veces no es efectiva ya que llega cuando todo ya sucedió, ella nos indica que seria bueno que exista una herramienta tecnológica que le permita responder de forma inmediata y discreta ante los peligros que suceden durante su trabajo, indica que le parece una buena opción el botón de emergencia pero también requiere una intervención real y un apoyo mutuo entre la empresa y las autoridades , también le parece interesante la idea de que la empresa puede monitorear el vehículo en todo momento porque las zonas no siempre tienen cobertura y no siempre se podra pedir ayuda de forma efectiva.
 
----
 
 **Evidencia:**<br>
 
@@ -904,9 +943,8 @@ Cuando sucede alguna emergencia o accidente ya que no tiene un sistema que le pe
 - Duración: 10:05
 
 Link:<br>
-[https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241b676_upc_edu_pe/IQCL3fTvBLxITYjDhPrtLj7KAcQFgukmFh_QtFFPPKJ-eHY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ckw8Ai](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241b676_upc_edu_pe/IQCL3fTvBLxITYjDhPrtLj7KAcQFgukmFh_QtFFPPKJ-eHY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ckw8Ai)
+[https://youtu.be/MvWqWy0qacM](https://youtu.be/MvWqWy0qacM)
 
----
 
 **Resumen:**<br>
 
@@ -914,7 +952,6 @@ La representante de ETUCHISA SAC señala que actualmente la empresa gestiona las
 Entre los principales riesgos que afectan a la empresa se encuentran la extorsión y los robos, los cuales representan una preocupación para la seguridad de conductores y pasajeros. Ante un incidente, la comunicación mediante medios tradicionales dificulta conocer rápidamente lo ocurrido y actuar de manera oportuna. Asimismo, la empresa presenta dificultades para realizar un seguimiento constante de sus unidades y conductores durante la jornada.
 La entrevistada considera que una solución tecnológica que permita monitorear las unidades en tiempo real y enviar alertas de emergencia con ubicación GPS podría facilitar la atención de incidentes y mejorar la capacidad de respuesta de la empresa. También considera importante que la central pueda recibir información relevante al momento de producirse una emergencia. Finalmente, manifiesta que entre los principales factores que podrían influir en la implementación de este tipo de sistema se encuentran el costo de implementación y la capacitación del personal.<br>
 
----
 
 **Evidencia:**<br>
 
@@ -932,9 +969,8 @@ La entrevistada considera que una solución tecnológica que permita monitorear 
 - Duración: 9:09
 
 Link:<br>
-[https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241b676_upc_edu_pe/IQBcP-tLhCQARb4AwSg-W0BFAbZ7pD90b24OMl_0ON6_G3Y?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vIKChc](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241b676_upc_edu_pe/IQBcP-tLhCQARb4AwSg-W0BFAbZ7pD90b24OMl_0ON6_G3Y?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vIKChc)
+[https://youtu.be/5E_0ktoDSDk](https://youtu.be/5E_0ktoDSDk)
 
----
 
 **Resumen:**<br>
 El entrevistado, propietario de 12 unidades de transporte público que realizan el recorrido desde Pacasmayo hasta Santa Anita, manifiesta que la empresa y sus conductores desarrollan sus actividades en un entorno de alta inseguridad. La extorsión constituye el principal riesgo, debido a los constantes cobros de cupos y amenazas dirigidas hacia los transportistas. Además, señala que las organizaciones criminales pueden llegar a conocer información personal de los conductores, incrementando su nivel de vulnerabilidad.
@@ -942,7 +978,6 @@ Ante situaciones de emergencia, la respuesta de las autoridades suele ser lenta,
 
 El entrevistado considera que el uso de herramientas tecnológicas para monitorear las unidades y atender emergencias podría contribuir a mejorar la seguridad durante los recorridos. Entre las alternativas que considera útiles se encuentran las cámaras, sensores y sistemas de monitoreo. Asimismo, muestra una percepción favorable hacia una solución que permita generar alertas y proporcionar información a la central durante una emergencia. Sin embargo, señala que para implementar adecuadamente este tipo de sistema sería necesario considerar la capacitación de los usuarios y del personal encargado de utilizar la plataforma.<br>
 
----
 
 Link
 
@@ -960,16 +995,13 @@ Link
 - Duración: 10:11
 
 Link:<br>
+[https://youtu.be/0iuuQLrWrmc](https://youtu.be/0iuuQLrWrmc)
 
-[https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241b676_upc_edu_pe/IQDCZZFwhpmnTbMiDpsMPlX1ATSjSjmOMbAAfT8FFxeKJJo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6pfzBw](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241b676_upc_edu_pe/IQDCZZFwhpmnTbMiDpsMPlX1ATSjSjmOMbAAfT8FFxeKJJo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6pfzBw)
-
----
 
 **Resumen:**<br>
 
 El representante de la empresa Nueva Estrella describe un contexto altamente crítico donde la extorsión es el principal problema estructural, con cobros elevados por parte de organizaciones criminales, incluso múltiples grupos simultáneamente. Menciona que estas situaciones generan escasez de conductores, ya que muchos abandonan el trabajo o migran al extranjero por temor. La empresa no cuenta con mecanismos efectivos de prevención. Reconoce que no existen herramientas tecnológicas adecuadas y que dependen de procesos manuales. Considera que una solución tecnológica sería útil, especialmente si permite comunicación directa con autoridades, pero señala que su principal preocupación es la falta de respuesta del Estado.<br>
 
----
 
 **Evidencia:**<br>
 
@@ -987,10 +1019,8 @@ El representante de la empresa Nueva Estrella describe un contexto altamente cr�
 - Duración: 2:43
 
 Link:<br>
+[https://youtu.be/W8gGj36mgvk](https://youtu.be/W8gGj36mgvk)
 
-[https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQDHmp9-2CqcSILQNNkNkatEAZyKlcHDyE3INzmOPthFIo0?e=HRpHE8&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQDHmp9-2CqcSILQNNkNkatEAZyKlcHDyE3INzmOPthFIo0?e=HRpHE8&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
-
----
 
 **Resumen:**<br>
 
@@ -998,7 +1028,6 @@ La representante entrevistada indica que su empresa gestiona las emergencias de 
 
 La principal limitación para conocer en tiempo real lo que ocurre dentro de una unidad es que el GPS solo permite ver la ubicación, mas no lo que sucede a bordo: si una unidad se detiene o se desvía, no es posible distinguir si se trata de tráfico, una avería o un asalto. Algunas unidades cuentan con cámaras, pero estas graban de forma local y el video se revisa recién después del incidente, además el conductor no puede comunicarse durante una emergencia sin exponerse. Sobre los riesgos que más afectan a la empresa, señala en primer lugar la extorsión —que incluye cobro de cupos, amenazas y ataques contra conductores y unidades—, seguida de los asaltos a pasajeros y personal, las agresiones dentro de las unidades, los accidentes de tránsito y el robo de autopartes; estos riesgos generan además una alta rotación de conductores y dificultades para operar en ciertas rutas y horarios.<br>
 
----
 
 **Evidencia:**<br>
 
@@ -2183,13 +2212,13 @@ Finalmente, el video muestra los principales flujos de interacción del prototip
 
 ![Web Applications Prototyping](docs/assets/web-applications-ux-ui-design/web-applications-prototyping/desktop.png)
 
-URL del video: [https://upcedupe-my.sharepoint.com/personal/u202418823_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202418823%5Fupc%5Fedu%5Fpe%2FDocuments%2FSecurity%20Bus%2FDesktop%20Prototyping%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E3b7ed5d3%2D4cf6%2D4834%2D9541%2D63af6480793c&isDarkMode=true](https://upcedupe-my.sharepoint.com/personal/u202418823_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202418823%5Fupc%5Fedu%5Fpe%2FDocuments%2FSecurity%20Bus%2FDesktop%20Prototyping%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E3b7ed5d3%2D4cf6%2D4834%2D9541%2D63af6480793c&isDarkMode=true)
+URL del video: [https://youtu.be/q9aPqTxtvmw](https://youtu.be/q9aPqTxtvmw)
 
 **<center>Mobile Applications Prototyping</center>**
 
 ![Mobile Applications Prototyping](docs/assets/web-applications-ux-ui-design/web-applications-prototyping/mobile.png)
 
-URL del video: [https://upcedupe-my.sharepoint.com/personal/u202418823_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202418823%5Fupc%5Fedu%5Fpe%2FDocuments%2FSecurity%20Bus%2FMobile%20Prototyping%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E0563ee92%2Dc5c9%2D4938%2Db01c%2D272aff8321f0](https://upcedupe-my.sharepoint.com/personal/u202418823_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202418823%5Fupc%5Fedu%5Fpe%2FDocuments%2FSecurity%20Bus%2FMobile%20Prototyping%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E0563ee92%2Dc5c9%2D4938%2Db01c%2D272aff8321f0)
+URL del video: [https://youtu.be/pa0T7WIMkxQ](https://youtu.be/pa0T7WIMkxQ)
 
 ### 4.6. Domain-Driven Software Architecture
 
@@ -2820,7 +2849,7 @@ Historial de turnos e impacto en números. El historial lista los turnos con su 
 
 Para evidenciar las funcionalidades implementadas, se adjunta un video donde se muestra la navegación entre las vistas, la interacción con el botón de pánico y la comunicación con la Fake API desplegada.
 
-URL del video de ejecución de la Web Application: [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQC9xqrLUfGBTKetm5mY0sOrAQ1vPREJ-m9pPR_8LgcypCI?e=u1aGF4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418823_upc_edu_pe/IQC9xqrLUfGBTKetm5mY0sOrAQ1vPREJ-m9pPR_8LgcypCI?e=u1aGF4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+URL del video de ejecución de la Web Application: [https://youtu.be/0zzbOlLqRNA](https://youtu.be/0zzbOlLqRNA)
 
 ##### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
@@ -3385,7 +3414,7 @@ Para ilustrar la navegación completa se preparó un video de ejecución:
 
 ![video-ejecucion-sprint3](docs/assets/Cap5/sprint03/video-ejecucion-sprint3.png)
 
-- Video de ejecución del Sprint 3: [https://upcedupe-my.sharepoint.com/personal/u202418823_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202418823%5Fupc%5Fedu%5Fpe%2FDocuments%2FSecurity%20Bus%2Fabout%20the%20product%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E17c5282c%2D68d4%2D477a%2Dac44%2De475636d3577](https://upcedupe-my.sharepoint.com/personal/u202418823_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202418823%5Fupc%5Fedu%5Fpe%2FDocuments%2FSecurity%20Bus%2Fabout%20the%20product%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E17c5282c%2D68d4%2D477a%2Dac44%2De475636d3577)
+- Video de ejecución del Sprint 3: [https://youtu.be/pWE6eGsnw6E](https://youtu.be/pWE6eGsnw6E)
 
 ##### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
@@ -3397,7 +3426,7 @@ Todas las rutas utilizan el prefijo `/api/v1`, nombres en minúscula y notación
  
 - Repositorio del backend: [https://github.com/AstroBusTeam/AstroBusTeam-BackEnd](https://github.com/AstroBusTeam/AstroBusTeam-BackEnd)
 - Repositorio del frontend: [https://github.com/AstroBusTeam/AstroBusTeam-FrontEnd](https://github.com/AstroBusTeam/AstroBusTeam-FrontEnd)
-- Documentación interactiva: [https://securitybus-apg-api-hha7gwepbjhqg3b6.westus3-01.azurewebsites.net/scalar/](https://securitybus-apg-api-hha7gwepbjhqg3b6.westus3-01.azurewebsites.net/scalar/)
+- Documentación interactiva: [https://astrobus-oficial-api-apavhdhrg3c9cqdm.chilecentral-01.azurewebsites.net/scalar/](https://astrobus-oficial-api-apavhdhrg3c9cqdm.chilecentral-01.azurewebsites.net/scalar/)
 
 A continuación se presenta el registro completo de las operaciones implementadas, organizadas por módulo. En la columna de parámetros, el signo `?` indica un campo opcional; los nombres de los cuerpos (Body) corresponden a los recursos definidos en la capa de interfaces del backend.
  
@@ -3642,7 +3671,7 @@ La solución se distribuye en cuatro componentes alojados en plataformas distint
 |---|---|---|---|
 | Landing Page | GitHub Pages | Sitio estático de presentación del producto | https://github.com/AstroBusTeam/SecurityBus-landing-page-aw |
 | Web Application (Frontend) | Firebase Hosting | Aplicación Vue 3 compilada con Vite y publicada como sitio estático | https://securitybus-730-aw-front-7bf31.web.app |
-| Web Services (Backend) | Microsoft Azure – Web App Linux (.NET 10) | API REST en ASP.NET Core con documentación Scalar | https://securitybus-apg-api-hha7gwepbjhqg3b6.westus3-01.azurewebsites.net/scalar/ |
+| Web Services (Backend) | Microsoft Azure – Web App Linux (.NET 10) | API REST en ASP.NET Core con documentación Scalar | https://astrobus-oficial-api-apavhdhrg3c9cqdm.chilecentral-01.azurewebsites.net/scalar/ |
 | Base de datos | Azure Database for MySQL – servidor flexible | Base de datos relacional del backend, con acceso restringido mediante reglas de firewall y SSL | Acceso restringido (securitybus-apg-db.mysql.database.azure.com) |
  
 Dado que el frontend y el backend se publican en dominios distintos, el navegador aplica la política de mismo origen, por lo que fue necesario habilitar explícitamente las peticiones entre ambos mediante CORS. Del mismo modo, la cadena de conexión a la base de datos se inyecta mediante variables de entorno para no exponer credenciales en el código fuente.
@@ -3811,6 +3840,381 @@ Actividades colaborativas más relevantes:
 * Documentación de los endpoints con OpenAPI y Scalar en español e inglés.
 * Localización de los mensajes de error de la API.
 * Adaptación de la Web Application para consumir los Web Services.
+
+#### 5.2.4. Sprint 4
+
+##### 5.2.4.1. Sprint Planning 4
+
+La planificación del Sprint 4 cierra el ciclo de entregas del proyecto. En ella el equipo revisó el estado del producto al terminar el Sprint 3, tomó las recomendaciones de ese Sprint como punto de partida y fijó el objetivo, las historias técnicas seleccionadas y la capacidad de trabajo comprometida para la entrega final. La siguiente tabla resume el acta de la reunión.
+ 
+| Sprint # | Sprint 4 |
+|---|---|
+| **Sprint Planning Background** | |
+| Date | 16/11/2026 |
+| Time | 4:00 PM |
+| Location | Virtual |
+| Prepared By | Pillaca Gonzales, Andy Saúl |
+| Attendees (to planning meeting) | Alvarado Millan, Boris / Justo Yauricasa, Alexander Paolo / Martinez Ramos, Bryan Felix / Pillaca Gonzales, Andy Saúl / Nawrocki Loureiro, Ian Andre |
+| Sprint 3 Review Summary | Durante el Sprint 3 se construyeron los Web Services de SecurityBus con C# y ASP.NET Core (.NET 10), organizados en los bounded contexts Shared, Fleet, Operations, Alerts e IAM, con persistencia en MySQL mediante Entity Framework Core y documentación con OpenAPI y Scalar. El backend se desplegó en Microsoft Azure, la aplicación web dejó de usar la Fake API para consumirlo mediante el módulo `backend-adapter.js` y se realizaron las entrevistas de validación con evaluación heurística. |
+| Sprint 3 Retrospective Summary | El equipo destacó que dividir el trabajo por bounded context permitió avanzar en paralelo y que los Pull Requests mantuvieron un historial ordenado. Como principal oportunidad de mejora, se identificó que los endpoints no exigían credenciales: el ingreso del conductor se validaba solo con su código de empleado y cualquier cliente podía invocar las operaciones de gestión. También se acordó documentar el despliegue paso a paso para que cualquier integrante pudiera reproducirlo. |
+| **Sprint Goal & User Stories** | |
+| Sprint 4 Goal | Implementar la autenticación y la autorización de los Web Services con tokens JWT y control de permisos por rol (administrador, operador y conductor), integrar el acceso diferenciado de la empresa y del conductor en la aplicación web, volver a desplegar la solución en Microsoft Azure con su configuración por variables de entorno y cerrar las observaciones pendientes para la entrega final. El objetivo se considerará cumplido cuando ninguna operación protegida responda sin un token válido, cada rol acceda solo a lo que le corresponde y la aplicación publicada opere de extremo a extremo sobre el backend desplegado. |
+| Sprint 4 Velocity | 8 Story Points |
+| Sum of Story Points | 8 Story Points (TS07: 5, TS13: 3) |
+
+##### 5.2.4.2. Aspect Leaders and Collaborators
+
+La matriz de liderazgo y colaboración reparte las responsabilidades del Sprint de forma explícita: para cada aspecto se designa a un integrante líder (L), responsable de coordinar su avance y de responder por su calidad, y se reconoce al resto como colaboradores (C). En el Sprint 3 el trabajo se dividió por bounded context; en el Sprint 4, en cambio, la seguridad atraviesa todos los contextos, por lo que el equipo organizó los aspectos según las capas de la solución que debían cambiar. Los aspectos definidos fueron los siguientes:
+ 
+1. **IAM (autenticación y autorización):** emisión y validación de tokens JWT, roles y verificación del conductor con token.
+2. **Protección de servicios:** aplicación de los permisos por rol sobre los controladores de Fleet, Operations, Alerts y Users.
+3. **Shared (configuración de seguridad):** secreto de firma, cifrado de contraseñas, primer administrador, usuarios de ejemplo y respuestas de error localizadas.
+4. **Frontend Authentication & Deployment:** pantalla de acceso de la empresa, sesión, guardia de rutas por rol y redespliegue en Azure y Firebase.
+5. **Validation & Documentation:** pruebas de autorización por rol, documentación de los servicios y evidencias del informe.
+
+| Team Member (Last Name, First Name) | GitHub Username | IAM | Protección de servicios | Shared | Frontend Authentication & Deployment | Validation & Documentation |
+|------------------------|-----------------------|---|---|-------|---|---|
+| Alvarado Millan, Boris | borisalvaradomillanPE | C | C | **L** | C | C |
+| Justo Yauricasa, Alexander Paolo | AlexanderJusto | C | C | C | C | **L** |
+| Martinez Ramos, Bryan Felix | BryanMR1 | C | **L** | C | C | C |
+| Nawrocki Loureiro, Ian Andre | IanNaw | **L** | C | C | C | C |
+| Pillaca Gonzales, Andy Saúl | apillacag | C | C | C | **L** | C |
+ 
+Cada aspecto tuvo un líder distinto, lo que permitió desarrollar en paralelo la lógica de autenticación, la protección de los servicios y la integración con la aplicación web. La siguiente tabla precisa el alcance de cada aspecto y sus entregables principales.
+ 
+| Aspecto | Líder | Alcance | Entregables principales |
+|---|---|---|---|
+| IAM | Ian Nawrocki | Identidad y credenciales | `POST /api/v1/tokens`, servicio de generación de tokens JWT, `RequestAuthorizationMiddleware`, token del conductor en `driver-verification` |
+| Protección de servicios | Bryan Martinez | Permisos por rol en los controladores | Atributo `[Authorize]` con roles en Fleet, Operations, Alerts y Users |
+| Shared | Boris Alvarado | Configuración transversal de seguridad | Variable `TokenSettings__Secret`, cifrado BCrypt, administrador inicial, usuarios de ejemplo por rol, respuestas 401 y 403 localizadas |
+| Frontend Authentication & Deployment | Andy Pillaca | Acceso en la aplicación web y publicación | `staff-sign-in`, `authentication.guard.js`, interceptor de Axios, redespliegue en Azure y Firebase |
+| Validation & Documentation | Alexander Justo | Verificación y documentación | Pruebas de autorización por rol, documentación en Scalar con token Bearer, evidencias del Sprint |
+
+##### 5.2.4.3. Sprint Backlog 4
+
+El Sprint Backlog 4 descompone en tareas las historias seleccionadas del Product Backlog. En esta iteración se priorizaron las Technical Stories **TS07 (Servicio de autenticación de peticiones)** y **TS13 (Servicio de verificación de permisos)**, que el equipo había dejado como recomendación al cierre del Sprint 3. Como en el Sprint anterior, se registraron además tareas de soporte técnico que no derivan de una historia del Product Backlog: la integración del frontend, el redespliegue, las pruebas y la documentación, por lo que figuran sin identificador de historia.
+ 
+Tablero del Sprint 4: COMPLETAR (enlace de Trello)
+ 
+| User Story Id | User Story Title | Work Item / Task Id | Work Item / Task Title | Description | Estimation | Assigned To | Status |
+|---|---|---|---|---|---|---|---|
+| TS07 | Servicio de autenticación de peticiones | T41 | Emisión de tokens | `POST /api/v1/tokens` valida usuario y contraseña y devuelve un token JWT firmado con vigencia de 8 horas. | 4h | Ian Nawrocki | Done |
+| TS07 | Servicio de autenticación de peticiones | T42 | Protección global de peticiones | Filtro de autorización aplicado a todos los controladores; solo `tokens` y `driver-verification` son públicos. | 3h | Ian Nawrocki | Done |
+| TS07 | Servicio de autenticación de peticiones | T43 | Token del conductor | `POST /api/v1/authentication/driver-verification` devuelve, además de la identidad, un token con rol de conductor. | 2h | Ian Nawrocki | Done |
+| TS07 | Servicio de autenticación de peticiones | T44 | Secreto y primer administrador | Secreto de firma por variable de entorno (la aplicación no inicia sin él), contraseñas con BCrypt y creación del primer administrador. | 3h | Boris Alvarado | Done |
+| TS13 | Servicio de verificación de permisos | T45 | Permisos en Fleet | Roles admin, operator y driver; gestión de conductores, vehículos, rutas y asignaciones solo para admin y operator. | 3h | Bryan Martinez | Done |
+| TS13 | Servicio de verificación de permisos | T46 | Permisos en Operations y Alerts | Restricción de las operaciones de gestión de posiciones, alertas, tipos, intentos, entregas, canales y centros de control. | 3h | Alexander Justo | Done |
+| TS13 | Servicio de verificación de permisos | T47 | Gestión de usuarios | Todas las operaciones de `/api/v1/users` restringidas al rol administrador. | 2h | Bryan Martinez | Done |
+| TS13 | Servicio de verificación de permisos | T48 | Respuestas 401 y 403 | Errores `ProblemDetails` localizados en español e inglés: 401 sin token válido y 403 con rol insuficiente. | 2h | Boris Alvarado | Done |
+| — | Integración del frontend (soporte técnico) | T49 | Acceso de la empresa | Pantalla `staff-sign-in`, inicio de sesión con usuario y contraseña y sesión guardada en el navegador. | 4h | Andy Pillaca | Done |
+| — | Integración del frontend (soporte técnico) | T50 | Guardia de rutas e interceptor | Redirección según el rol, envío del token en cada petición y cierre de sesión ante una respuesta 401. | 4h | Andy Pillaca | Done |
+| — | Despliegue (soporte técnico) | T51 | Redespliegue en Azure | Nuevo grupo de recursos, servidor MySQL y Web App con las variables de seguridad y de CORS; publicación del frontend en Firebase. | 5h | Andy Pillaca | Done |
+| — | Validación (soporte técnico) | T52 | Pruebas de autorización | Casos 200, 401 y 403 por rol en Scalar y en la aplicación, y corrección de las incidencias encontradas. | 4h | Todo el equipo | Done |
+| — | Documentación de la API | T53 | Documentación de seguridad | Documentación de `tokens`, del token del conductor y de los permisos por rol en Scalar y en el informe. | 3h | Alexander Justo | Done |
+
+##### 5.2.4.4. Development Evidence for Sprint Review
+
+Esta sección presenta la evidencia del desarrollo de la iteración: qué se construyó para asegurar la solución y mediante qué commits quedó registrado en los repositorios.
+ 
+Durante el Sprint 4 el equipo incorporó la seguridad a los Web Services y a la aplicación web sin alterar la arquitectura por bounded contexts definida en el Sprint 3. En el backend, el contexto IAM pasó de verificar la identidad del conductor a emitir y validar tokens JWT. El flujo es el siguiente: el cliente obtiene un token en `POST /api/v1/tokens` (usuarios de la empresa) o en `POST /api/v1/authentication/driver-verification` (conductores) y lo envía en el encabezado `Authorization: Bearer`. Un middleware lee el token y almacena la identidad del solicitante; luego un filtro de autorización, registrado de forma global, rechaza con **401** toda petición sin token válido y con **403** toda petición cuyo rol no esté permitido para la operación.
+ 
+Los componentes principales de la implementación fueron los siguientes:
+ 
+- **Tokens JWT:** firmados con una clave secreta que se lee de la variable de entorno `TokenSettings__Secret`. Si la variable no existe o es demasiado corta, la aplicación no inicia, lo que evita publicar el backend sin protección. La vigencia del token es de 8 horas.
+- **Roles:** `admin`, `operator` y `driver`. Las operaciones de gestión de Fleet, Operations y Alerts requieren `admin` u `operator`, y la administración de usuarios requiere `admin`.
+- **Contraseñas:** se almacenan cifradas con BCrypt y nunca se devuelven en las respuestas.
+- **Endpoints públicos:** únicamente la emisión de tokens y la verificación del conductor, que es el paso previo a la sesión.
+- **Aplicación web:** el módulo IAM incorporó la pantalla de acceso de la empresa, el almacenamiento de la sesión, una guardia de rutas que separa lo que puede ver el conductor de lo que puede ver la empresa y un interceptor de Axios que adjunta el token y cierra la sesión cuando el backend responde 401.
+La siguiente tabla reúne los commits que representan los hitos principales del Sprint. Se obtienen de cada repositorio con el comando:
+
+**Repositorio del backend**
+ 
+| Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
+|---|---|---|---|---|
+| AstroBusTeam-BackEnd | `main` | `5619c21` | Merge pull request #10 from AstroBusTeam/develop | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `eb3e9f2` | docs(fleet): explain the single active assignment rule | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `05f6aab` | docs(alerts): explain escalation of alerts to critical | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `9543e58` | docs: clarify error handling for unknown usernames and wrong passwords | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `bdcad94` | docs: clarify identity verification requirements for drivers | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `e73b072` | docs: clarify behavior for position updates and password handling in Vehicle and User models | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `6ec309c` | docs: add clarifications for priority normalization in Delivery and username uniqueness in UserCommandService | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `c72e37c` | docs: add comments in Assignment | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `73f397b` | docs: add comments in Alert | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `f420028` | docs(config): clarify JWT validation, API responses and database configuration | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `dad9fce` | docs(persistence): clarify referential integrity, cascade deletion and naming conventions | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `6e01b2e` | docs(fleet): clarify driver validation, data privacy and deletion constraints | 30/11/2026 |
+| AstroBusTeam-BackEnd | `main` | `c9fe2ee` | Merge pull request #11 from AstroBusTeam/develop | 30/11/2026 |
+| AstroBusTeam-BackEnd | `develop` | `8751728` | feat: improve backend | 29/11/2026 |
+ 
+**Repositorio del frontend**
+ 
+| Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
+|---|---|---|---|---|
+| AstroBusTeam-FrontEnd | `develop` | `552fe70` | feat: improve frontend | 29/11/2026 |
+| AstroBusTeam-FrontEnd | `main` | `fb03484` | Merge branch 'main' into develop | 29/11/2026 |
+| AstroBusTeam-FrontEnd | `main` | `1aa6e57` | Merge pull request #10 from AstroBusTeam/develop | 29/11/2026 |
+| AstroBusTeam-FrontEnd | `develop` | `4ab9668` | docs(operations): document speed limit and warning thresholds | 30/11/2026 |
+| AstroBusTeam-FrontEnd | `develop` | `3cc568e` | docs(operations): explain the driver score formula | 30/11/2026 |
+| AstroBusTeam-FrontEnd | `develop` | `ea24674` | refactor: enhance comments for clarity in operations and shift management | 30/11/2026 |
+| AstroBusTeam-FrontEnd | `develop` | `88bc799` | refactor: enhance comments for clarity in operations routes and views | 30/11/2026 |
+| AstroBusTeam-FrontEnd | `develop` | `29f60fc` | refactor: enhance comments for clarity in alert detail, control center, staff sign-in, fleet map, and layout components | 30/11/2026 |
+| AstroBusTeam-FrontEnd | `develop` | `36910f1` | docs: document the rules for active assignment and cancellation of alerts | 30/11/2026 |
+| AstroBusTeam-FrontEnd | `develop` | `5ec19a2` | docs: document the cancellation window for the panic button | 30/11/2026 |
+| AstroBusTeam-FrontEnd | `develop` | `2c445f2` | docs: document the risks associated with creating panic alerts | 30/11/2026 |
+| AstroBusTeam-FrontEnd | `develop` | `2f7dcb3` | docs(app): clarify unauthorized handling, dark mode and tooltip configuration | 30/11/2026 |
+| AstroBusTeam-FrontEnd | `develop` | `040de2b` | docs(fleet): document resource loading and API state synchronization | 30/11/2026 |
+| AstroBusTeam-FrontEnd | `develop` | `a34d73f` | docs(iam): clarify session restoration and authentication behavior | 30/11/2026 |
+| AstroBusTeam-FrontEnd | `main` | `ee7b7d5` | Merge pull request #11 from AstroBusTeam/develop | 30/11/2026 |
+
+Los commits registrados corresponden a los cinco integrantes del equipo, lo que evidencia que todos participaron en el cierre del Sprint:
+ 
+| Integrante (GitHub) | Commits del Sprint visibles en la evidencia | Aporte |
+|---|---|---|
+| apillacag | Mejoras de backend y frontend; integración de ramas mediante Pull Requests | Consolidación de las versiones finales en `develop` y `main` |
+| BryanMR1 | Documentación de Fleet, persistencia, configuración JWT, sesión y manejo de accesos no autorizados | Reglas de validación, integridad de datos y autenticación |
+| IanNaw | Documentación de servicios de usuarios y de verificación de identidad; comentarios en vistas del frontend | Claridad del código en IAM y en la interfaz |
+| borisalvaradomillanPE | Documentación de asignaciones, escalación de alertas, puntaje del conductor y umbrales de velocidad | Reglas de negocio de Fleet, Alerts y Operations |
+| ConeroMen | Documentación de alertas, asignaciones y del botón de pánico | Reglas de alertas y de cancelación |
+
+##### 5.2.4.5. Execution Evidence for Sprint Review
+
+La evidencia de ejecución muestra que la seguridad funciona de extremo a extremo: que la aplicación web obtiene un token, que lo envía en cada petición, que el backend lo valida y que cada rol accede solo a lo que le corresponde. Para ello se describen los flujos que quedaron operativos y se presentan las capturas de cada pantalla.
+ 
+**Acceso diferenciado por tipo de usuario.** La aplicación distingue dos formas de ingresar. El conductor ingresa con su código de empleado en la pantalla de verificación, y el backend, además de comprobar que esté activo y tenga una unidad asignada, le entrega un token con rol de conductor. La empresa ingresa con usuario y contraseña en la pantalla de acceso de la empresa, y el backend devuelve un token con el rol del usuario (administrador u operador). Quienes tienen rol de conductor no pueden usar la pantalla de la empresa y son dirigidos al acceso del conductor.
+ 
+| Flujo | Pantalla (ruta) | Servicio del backend consumido |
+|---|---|---|
+| Verificación del conductor con token | Acceso conductor (`/iam/identity-verification`) | `POST /authentication/driver-verification` |
+| Inicio de sesión de la empresa | Acceso empresa (`/iam/staff-sign-in`) | `POST /tokens` |
+| Operación del conductor | Inicio, mapa, botón de pánico, historial (`/operations/...`) | `/shifts`, `/alerts`, `/vehicle-positions` con token de conductor |
+| Administración de la empresa | Centro de control, conductores, vehículos y asignaciones (`/administration/...`) | `/drivers`, `/vehicles`, `/assignments` con token de admin u operator |
+| Sesión vencida | Cualquier pantalla protegida | Respuesta 401: la aplicación cierra la sesión y pide ingresar de nuevo |
+ 
+**Control de acceso por rol en la interfaz.** Una guardia de rutas revisa cada navegación. Sin sesión, cualquier ruta privada redirige al acceso del conductor. Con sesión de la empresa, solo se permiten la administración y el registro de alertas. Con sesión de conductor, se bloquean la administración y el registro de alertas, que corresponden a la central.
+ 
+**Pruebas de autorización sobre los Web Services.** Se verificó el comportamiento de la API con tokens de cada rol. La tabla resume los escenarios probados y el resultado esperado.
+ 
+| Escenario | Solicitante | Resultado esperado |
+|---|---|---|
+| Consultar cualquier recurso protegido sin token | Sin token | 401 Unauthorized |
+| Iniciar sesión con credenciales incorrectas | Cualquiera | 401 Unauthorized |
+| Iniciar sesión con un usuario inactivo | Usuario inactivo | 403 Forbidden |
+| Registrar un conductor | Token de operator | 200 / 201 |
+| Registrar un conductor | Token de driver | 403 Forbidden |
+| Listar usuarios | Token de admin | 200 OK |
+| Listar usuarios | Token de operator | 403 Forbidden |
+| Verificar a un conductor con código válido | Público | 200 OK con token |
+ 
+<div align="center">
+  <h5>Acceso de la empresa con usuario y contraseña</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_staff_sign_in.png" alt="Acceso empresa" width="80%">
+</div>
+<div align="center">
+  <h5>Verificación del conductor</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_driver_verification.png" alt="Verificación del conductor" width="80%">
+</div>
+<div align="center">
+  <h5>Centro de control con la sesión de la empresa</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_control_center.png" alt="Centro de control" width="80%">
+</div>
+<div align="center">
+  <h5>Respuesta 401 sin token en Scalar</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_scalar_401.png" alt="Respuesta 401" width="80%">
+</div>
+<div align="center">
+  <h5>Acceso como rol de Operador y obtener token en Scalar</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_operator.png" alt="acceso rol operador y obtener token" width="80%">
+  <h5>Respuesta 403 con un rol insuficiente en Scalar</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_scalar_403.png" alt="Respuesta 403" width="80%">
+</div>
+
+Para ilustrar la navegación completa y las restricciones por rol se preparó un video de ejecución:
+ 
+- **Video de ejecución del Sprint 4:** [https://youtu.be/kXPcDeqBa3o](https://youtu.be/kXPcDeqBa3o)
+
+##### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+La documentación de los servicios es el contrato entre el backend y quienes lo consumen. En el Sprint 4 se actualizó para reflejar la seguridad: la especificación OpenAPI publicada en Scalar indica ahora qué operaciones son públicas, cuáles exigen un token y qué respuestas 401 y 403 puede devolver cada una. Para probar una operación protegida desde Scalar, se obtiene primero un token en `POST /api/v1/tokens` y se registra en la opción de autenticación Bearer de la herramienta.
+ 
+Con estos cambios, la API expone **67 operaciones distribuidas en 16 recursos**: el único recurso nuevo respecto al Sprint 3 es `tokens`.
+ 
+- **Repositorio del backend:** https://github.com/AstroBusTeam/AstroBusTeam-BackEnd
+- **Repositorio del frontend:** https://github.com/AstroBusTeam/AstroBusTeam-FrontEnd
+- **Documentación interactiva:** https://astrobus-oficial-api-apavhdhrg3c9cqdm.chilecentral-01.azurewebsites.net/scalar/
+
+**Módulo de Tokens**
+ 
+Permite a los usuarios de la empresa obtener un token de acceso.
+ 
+| Endpoint / Verbo HTTP | Descripción de la Acción | Parámetros Requeridos | Respuesta Esperada (JSON) |
+|---|---|---|---|
+| `POST /api/v1/tokens` | Valida las credenciales del usuario y emite un token JWT con vigencia de 8 horas. Es público. | Body: `SignInResource` (`username`, `password`). | **200 OK**: `AuthenticatedUserResource` (`username`, `role`, `driverId?`, `token`, `expiresAt`). Errores: 400, 401, 403. |
+ 
+**Módulo de Autenticación y Acceso**
+ 
+| Endpoint / Verbo HTTP | Descripción de la Acción | Parámetros Requeridos | Respuesta Esperada (JSON) |
+|---|---|---|---|
+| `POST /api/v1/authentication/driver-verification` | Verifica que el código de empleado pertenezca a un conductor habilitado con asignación activa y emite su token con rol de conductor. Es público. | Body: `VerifyDriverResource` (`employeeCode`). | **200 OK**: `DriverIdentityResource` (`driverId`, `employeeCode`, `fullName`, `vehicleId`, `vehicleCode`, `route`, `token`, `expiresAt`). Errores: 400, 403, 404. |
+ 
+**Módulo de Usuarios**
+ 
+Todas las operaciones de `/api/v1/users` (crear, listar, consultar, actualizar y eliminar) exigen un token con rol `admin`. Sin token responden 401 y con otro rol responden 403.
+ 
+**Permisos por rol sobre los recursos del sistema**
+ 
+| Recurso | Público | Cualquier usuario autenticado | admin y operator | Solo admin |
+|---|:---:|:---:|:---:|:---:|
+| `tokens` | Sí | | | |
+| `authentication/driver-verification` | Sí | | | |
+| `drivers`, `vehicles`, `bus-routes`, `assignments` (altas, ediciones y bajas) | | | Sí | |
+| `alert-types`, `control-centers`, `notification-channels`, `alert-attempts` | | | Sí | |
+| `alerts`, `deliveries`, `recipients`, `vehicle-positions` (operaciones de gestión) | | | Sí | |
+| `shifts` y demás consultas y operaciones del conductor | | Sí | | |
+| `users` | | | | Sí |
+ 
+**Respuestas de error de seguridad.** Todas siguen el estándar `ProblemDetails` (RFC 7807) y se localizan en español o inglés según el idioma de la petición:
+ 
+| Código | Cuándo ocurre |
+|---|---|
+| 401 Unauthorized | La petición no incluye un token válido o el token venció |
+| 403 Forbidden | El token es válido, pero el rol no tiene permiso para la operación, o el usuario está inactivo |
+ 
+<div align="center">
+  <h5>Scalar mostrando el recurso Tokens y la autenticación Bearer</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_scalar_tokens.png" alt="Scalar Tokens" width="80%">
+</div>
+<div align="center">
+  <h5>Obtención del token y respuesta del backend desplegado</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_token_response.png" alt="Respuesta del token" width="80%">
+</div>
+
+
+##### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+El Sprint 4 introdujo un cambio que exigió volver a desplegar el backend: la aplicación necesita ahora un secreto de firma de tokens que no puede almacenarse en el repositorio. Aprovechando este cambio, el equipo documentó el proceso completo de despliegue en una guía paso a paso, de modo que cualquier integrante pueda reproducirlo en su propia suscripción, y publicó una versión nueva de la solución en un grupo de recursos independiente. Este apartado identifica los componentes, describe el proceso seguido y presenta las evidencias.
+ 
+**A. Componentes desplegados y entornos cloud**
+ 
+| Componente | Plataforma | Descripción | URL |
+|---|---|---|---|
+| Landing Page | GitHub Pages | Sitio estático de presentación del producto | https://github.com/AstroBusTeam/SecurityBus-landing-page-aw |
+| Web Application (Frontend) | Firebase Hosting | Aplicación Vue 3 compilada con Vite, ahora apuntando al backend del Sprint 4 | https://securitybus-730-aw-front-7bf31.web.app |
+| Web Services (Backend) | Microsoft Azure, Web App Linux (.NET 10) | API REST en ASP.NET Core con autenticación JWT y documentación Scalar | https://astrobus-oficial-api-apavhdhrg3c9cqdm.chilecentral-01.azurewebsites.net/scalar/ |
+| Base de datos | Azure Database for MySQL, servidor flexible | Base relacional con acceso restringido por firewall y SSL | Acceso restringido (astrobus-oficial-mysql.mysql.database.azure.com) |
+ 
+**B. Configuración paso a paso del despliegue del backend en Microsoft Azure**
+ 
+Paso 1: Creación del grupo de recursos. Se creó el grupo `astrobus-oficial-rg` en la suscripción Azure for Students, en la región Chile Central, para agrupar los recursos de esta versión y poder administrarlos o eliminarlos conjuntamente.
+ 
+Paso 2: Creación del servidor MySQL. Se creó el servidor flexible `astrobus-oficial-mysql` (MySQL 8.0, nivel Burstable B1ms, autenticación por usuario y contraseña) y la base de datos `astrobus` con juego de caracteres `utf8mb4`. En la sección Networking se habilitó el acceso desde los servicios de Azure para la Web App y se agregó la dirección IP pública de cada integrante que necesitaba consultar los datos desde MySQL Workbench.
+ 
+Paso 3: Creación de la Web App. Se creó la aplicación `astrobus-oficial-api` con sistema operativo Linux, pila de ejecución .NET 10 y plan de precios Basic B1. Azure le asignó el dominio predeterminado con sufijo aleatorio que se muestra en la tabla anterior.
+ 
+Paso 4: Configuración de las variables de entorno. En la sección Environment variables de la Web App se registraron las siguientes variables, de modo que ningún secreto se almacena en el repositorio:
+ 
+| Variable | Propósito |
+|---|---|
+| `DATABASE_URL`, `DATABASE_USER`, `DATABASE_PASSWORD`, `DATABASE_SCHEMA` | Conexión al servidor MySQL |
+| `TokenSettings__Secret` | Clave de firma de los tokens JWT. Si falta o es muy corta, la aplicación no inicia |
+| `Database__SeedSampleData` | Carga inicial de datos de ejemplo y de los usuarios de cada rol; se desactiva una vez cargados |
+| `Cors__AllowedOrigins__0`, `__1` y `__2` | Orígenes autorizados: el entorno de desarrollo y los dos dominios de Firebase Hosting |
+ 
+Paso 5: Activación de HTTPS. En la configuración general de la Web App se activó la opción *HTTPS Only*.
+ 
+Paso 6: Compilación y publicación. Desde la carpeta de la solución se ejecutó `dotnet publish AstroBusTeam-BackEnd/AstroBusTeam-BackEnd.csproj -c Release -o out`, se comprimió el resultado en `app.zip` y se desplegó con la herramienta de línea de comandos de Azure: `az webapp deploy --resource-group astrobus-oficial-rg --name astrobus-oficial-api --src-path app.zip --type zip`.
+ 
+Paso 7: Verificación. Al iniciar, la aplicación crea las tablas y la vista `v_shift_summary` y carga los datos de ejemplo. Se abrió la documentación Scalar, se obtuvo un token en `POST /api/v1/tokens` con un usuario administrador y se comprobó que las operaciones protegidas respondían con ese token y rechazaban las peticiones sin él.
+ 
+**C. Despliegue del frontend en Firebase Hosting**
+ 
+En el archivo `.env.production` se definió `VITE_SAFEBUS_API_URL` con la dirección completa de la Web App seguida del prefijo `/api/v1`, y el archivo `.env.development` conservó la dirección del backend local. Se ejecutó `npm run build` y luego `firebase deploy --only hosting`, que publica la carpeta `dist` en el proyecto `securitybus-730-aw-front-7bf31`. Cada vez que cambia la URL del backend es necesario compilar y publicar de nuevo, porque el valor queda fijo dentro de los archivos generados.
+ 
+**D. Conexión desde MySQL Workbench**
+ 
+Para verificar los datos almacenados, cada integrante creó una conexión llamada «Azure AstroBus» con el host del servidor, el puerto 3306, el usuario administrador, el esquema `astrobus` y SSL en modo Require, y autorizó su IP en el firewall del servidor. La consulta `SELECT * FROM users;` permitió comprobar que los usuarios de cada rol y sus contraseñas cifradas estaban registrados.
+ 
+**E. Lecciones aprendidas durante el despliegue**
+ 
+- **CORS:** el navegador bloquea las peticiones desde Firebase si el origen no está autorizado en el backend. Se fijaron explícitamente los tres orígenes mediante variables de entorno y se verificó desde una ventana de incógnito para descartar copias en caché.
+- **Dominio con sufijo:** las aplicaciones nuevas de Azure reciben un dominio con un sufijo aleatorio, por lo que debe copiarse el valor exacto de *Default domain* en lugar de deducirlo del nombre.
+- **Nombres de variables:** Azure solo admite letras, números, puntos y guiones bajos; la sección anidada `TokenSettings:Secret` se escribe `TokenSettings__Secret`.
+- **Orden de la carga inicial:** los datos de ejemplo solo se cargan en tablas vacías, por lo que la variable debe activarse en el primer arranque.
+**F. Evidencias gráficas de despliegue**
+ 
+<div align="center">
+  <h5>Grupo de recursos astrobus-oficial-rg en Azure</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_azure_resource_group.png" alt="Grupo de recursos" width="80%">
+</div>
+<div align="center">
+  <h5>Web App astrobus-oficial-api (Overview con Default domain)</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_azure_webapp.png" alt="Web App" width="80%">
+</div>
+<div align="center">
+  <h5>Variables de entorno de la Web App (sin mostrar los valores secretos)</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_azure_env_vars.png" alt="Variables de entorno" width="80%">
+</div>
+<div align="center">
+  <h5>Servidor MySQL astrobus-oficial-mysql y base de datos astrobus</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_azure_mysql.png" alt="Servidor MySQL" width="80%">
+</div>
+<div align="center">
+  <h5>Despliegue exitoso con Azure CLI</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_azure_deploy_cli.png" alt="Despliegue con Azure CLI" width="80%">
+</div>
+<div align="center">
+  <h5>Conexión «Azure AstroBus» y tabla users en MySQL Workbench</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_workbench_users.png" alt="MySQL Workbench" width="80%">
+</div>
+<div align="center">
+  <h5>Frontend publicado en Firebase Hosting consumiendo el backend con autenticación</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_frontend_firebase.png" alt="Frontend en Firebase" width="80%">
+</div>
+
+##### 5.2.4.8. Team Collaboration Insights during Sprint
+
+Durante el Sprint 4 se mantuvo la estrategia GitFlow definida para el proyecto. Cada aspecto del Sprint se desarrolló en una rama propia creada a partir de `develop`, y los cambios se integraron mediante Pull Requests que fueron revisados antes de incorporarse; luego, los cambios verificados de `develop` pasaron a `main`. Los commits siguieron la convención Conventional Commits (`feat`, `fix`, `docs`, `chore`), lo que facilita rastrear el propósito de cada cambio. A diferencia del Sprint 3, en el que cada integrante construyó un bounded context completo, la seguridad atravesó todos los contextos, por lo que fue necesario coordinar con más frecuencia: los cambios en los controladores de Fleet, Operations y Alerts debían alinearse con el modelo de roles definido en IAM.
+ 
+| Integrante | Aporte principal en el Sprint 4 |
+|---|---|
+| Andy Pillaca (apillacag) | Acceso de la empresa, sesión, guardia de rutas por rol e interceptor en el frontend; redespliegue en Azure y Firebase; guía de despliegue |
+| Boris Alvarado (borisalvaradomillanPE) | Configuración transversal de seguridad: secreto de firma, cifrado de contraseñas, primer administrador, usuarios de ejemplo y errores 401 y 403 localizados |
+| Bryan Martinez (BryanMR1) | Permisos por rol en los controladores de Fleet y restricción de la gestión de usuarios al administrador |
+| Alexander Justo (AlexanderJusto) | Permisos por rol en Operations y Alerts; pruebas de autorización por rol; documentación de seguridad en Scalar y en el informe |
+| Ian Nawrocki (IanNaw) | Contexto IAM: emisión y validación de tokens JWT, middleware de autorización y token del conductor |
+ 
+Las evidencias muestran que todos los integrantes participaron en el desarrollo, con commits distribuidos a lo largo del Sprint e integraciones frecuentes hacia `develop`. Entre las actividades colaborativas más relevantes destacan:
+ 
+- Diseño conjunto del modelo de roles (administrador, operador y conductor) y de qué operaciones corresponde a cada uno.
+- Implementación de la autenticación con tokens JWT y de la autorización por rol sobre los Web Services.
+- Integración del acceso diferenciado de la empresa y del conductor en la aplicación web.
+- Pruebas cruzadas entre frontend y backend con tokens de cada rol, y corrección de las incidencias detectadas.
+- Redespliegue de la solución en Azure y elaboración de una guía paso a paso para que cualquier integrante pueda reproducir el despliegue.
+- Actualización de la documentación de los servicios y del informe para la entrega final.
+El backend del proyecto registra COMPLETAR commits durante el Sprint y el frontend COMPLETAR, repartidos entre los cinco integrantes.
+ 
+Repositorio del backend: https://github.com/AstroBusTeam/AstroBusTeam-BackEnd
+ 
+Repositorio del frontend: https://github.com/AstroBusTeam/AstroBusTeam-FrontEnd
+ 
+<div align="center">
+
+  <h5>Evidencia 1: Gráfico de contribuciones por integrante del equipo (backend)</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_contributors_backend.png" alt="Contribuciones backend" width="80%">
+
+  <h5>Evidencia 2: Gráfico de contribuciones por integrante del equipo (frontend)</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_contributors_frontend.png" alt="Contribuciones frontend" width="80%">
+ 
+  <h5>Evidencia 3: Resumen de actividad mediante GitHub Pulse</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_pulse_activity.png" alt="GitHub Pulse" width="80%">
+ 
+  <h5>Evidencia 4: Pull Requests y merges del Sprint</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_pull_requests.png" alt="Pull Requests" width="80%">
+ 
+  <h5>Evidencia 5: Organización de ramas bajo GitFlow</h5>
+  <img src="docs/assets/Cap5/sprint04/sprint4_gitflow_branches.png" alt="Ramas GitFlow" width="80%">
+
+</div>
+<br>
 
 ### 5.3. Validation Interviews
 
@@ -3994,7 +4398,7 @@ Evalúa: Barreras de adopción y confianza.
 - Duración: 8:19
 
 **Link:** <br> 
-https://youtu.be/n2F7nvnLQew
+[https://youtu.be/n2F7nvnLQew](https://youtu.be/n2F7nvnLQew)
 
 **Resumen:** <br>
 Durante la entrevista, el participante indicó que desempeña funciones relacionadas con la administración y supervisión de las operaciones de una empresa de transporte público que cuenta actualmente con 12 unidades distribuidas en 4 rutas dentro de Lima Metropolitana. Comentó que la empresa suele enterarse de los incidentes mediante llamadas telefónicas y mensajes de WhatsApp enviados por los conductores. Sin embargo, señaló que durante una emergencia pueden presentarse demoras de aproximadamente 15 minutos debido a la falta de información precisa sobre la ubicación de las unidades. Actualmente utilizan herramientas como llamadas, mensajería y GPS para supervisar los recorridos, pero consideran que sería conveniente contar con una plataforma que centralice esta información.
@@ -4018,7 +4422,7 @@ Entre las principales oportunidades de mejora, recomendó incorporar informació
 - Duración: 3:03
 
 **Link:** <br> 
-https://youtu.be/GxN68AmgXF0
+[https://youtu.be/GxN68AmgXF0](https://youtu.be/GxN68AmgXF0)
 
 **Resumen:** <br>
 Durante la entrevista, el participante manifestó que es dueño de una empresa de transporte público y que actualmente cuenta con GPS en casi todas sus unidades; sin embargo, indicó que esta herramienta solo le permite conocer la ubicación de los vehículos, por lo que, cuando una unidad se detiene, no puede distinguir si se trata de tráfico, una avería o un asalto. En esos casos debe llamar al conductor, quien muchas veces no contesta por encontrarse manejando, lo que evidencia la necesidad de conocer en tiempo real lo que ocurre durante los recorridos.
@@ -4042,7 +4446,7 @@ Entre las principales oportunidades de mejora, recomendó incorporar la direcci�
 - Duración: 7:19
 
 **Link:** <br> 
-https://youtu.be/ZA6BMne6t4Y
+[https://youtu.be/ZA6BMne6t4Y](https://youtu.be/ZA6BMne6t4Y)
 
 **Resumen:** <br>
 
@@ -4072,7 +4476,7 @@ Finalmente, el participante manifestó una valoración positiva de SecurityBus y
 - Duración: 9:26
 
 **Link:** <br> 
-https://youtu.be/CCB8cJUYkFA 
+[https://youtu.be/CCB8cJUYkFA](https://youtu.be/CCB8cJUYkFA)
 
 **Resumen:** <br>
 Durante la entrevista, el participante manifestó que ha experimentado situaciones de inseguridad durante sus recorridos, incluyendo dos asaltos y amenazas relacionadas con el cobro de cupos. Destacó que una de sus principales dificultades es solicitar ayuda durante un incidente, debido a que utilizar la radio o realizar llamadas puede resultar complicado y ponerlo en una situación de mayor riesgo. Por ello, valoró especialmente la implementación de un botón de pánico que permita enviar alertas de manera rápida y discreta, compartiendo su ubicación en tiempo real con la central.
@@ -4098,7 +4502,7 @@ Entre las principales oportunidades de mejora, recomendó aumentar el tamaño de
 - Duración: 10:16
 
 **Link:** <br> 
-https://youtu.be/nf5it53Ai_w 
+[https://youtu.be/nf5it53Ai_w](https://youtu.be/nf5it53Ai_w)
 
 **Resumen:** <br>
 Durante la entrevista, el conductor con aproximadamente dos años de experiencia que trabaja en turnos de 6:00 a 11:00 a. m. y de 3:00 a 7:00 p. m., manifestó que él y otros compañeros de la empresa han enfrentado amenazas durante sus recorridos, principalmente en los tramos previos a llegar a la zona de destino en San Martín. Explicó que actualmente se comunican mediante un grupo de mensajería entre conductores, cobradores y gerentes, pero que este medio no funciona de forma eficaz, ya que la respuesta de la empresa no es inmediata y es necesario insistir para obtener atención. Mencionó que los buses cuentan con cámaras orientadas al ingreso y salida de pasajeros, por lo que valoró la existencia de un botón de alerta que permita pedir ayuda sin tener que comunicarse ni llamar desde un celular.
@@ -4122,7 +4526,7 @@ Entre las principales oportunidades de mejora, esperaba recibir una notificació
 - Duración: 7:26
 
 **Link:** <br> 
-https://youtu.be/KzHN6_0Wf_Q 
+[https://youtu.be/KzHN6_0Wf_Q](https://youtu.be/KzHN6_0Wf_Q)
 
 **Resumen:** <br>
 Durante la entrevista, el participante manifestó que cuenta con cinco años de experiencia trabajando como conductor de transporte público, realizando recorridos urbanos en diferentes horarios, incluyendo turnos nocturnos. Comentó que ha presenciado situaciones de inseguridad, como robos, amenazas y extorsiones hacia conductores. Asimismo, señaló que cuando ocurre una emergencia intenta comunicarse con la empresa mediante llamadas telefónicas, aunque no siempre obtiene una respuesta inmediata. Por ello, consideró importante contar con un mecanismo de comunicación directa y un botón de emergencia que permita solicitar ayuda rápidamente.
@@ -4333,13 +4737,9 @@ El video About-the-Product es el principal material de difusión del proyecto. S
 
 En él se expone la propuesta de valor y el modelo de negocio, se describen las principales funcionalidades (verificación del conductor, botón de pánico, monitoreo de la flota y registro de alertas), se muestra la aplicación en funcionamiento y se incluyen testimonios de los segmentos objetivo, que evidencian la utilidad y la aceptación de la solución. El material se publicó en Microsoft Stream y en YouTube, y se integró en la Landing Page del proyecto para facilitar su acceso.
 
-![Captura video about the product - onedrive](docs/assets/Cap5/sprint03/about-the-product.png)
-
-- About the product, Microsoft Stream: [https://upcedupe-my.sharepoint.com/personal/u202418823_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202418823%5Fupc%5Fedu%5Fpe%2FDocuments%2FSecurity%20Bus%2Fabout%20the%20product%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E17c5282c%2D68d4%2D477a%2Dac44%2De475636d3577](https://upcedupe-my.sharepoint.com/personal/u202418823_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202418823%5Fupc%5Fedu%5Fpe%2FDocuments%2FSecurity%20Bus%2Fabout%20the%20product%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E17c5282c%2D68d4%2D477a%2Dac44%2De475636d3577) 
-
 ![Captura video about the product - youtube](docs/assets/Cap5/sprint03/about-the-product-youtube.png)
 
-- About the product, YouTube: [https://www.youtube.com/watch?v=Nsoj39fO-LI](https://www.youtube.com/watch?v=Nsoj39fO-LI)
+- About the product, YouTube: [https://youtu.be/kXPcDeqBa3o](https://youtu.be/kXPcDeqBa3o)
 
 ## Conclusiones
 
@@ -4377,6 +4777,18 @@ El uso de GitFlow, Pull Requests y Conventional Commits mantuvo un historial ord
 
 Las entrevistas y la evaluación heurística aportaron evidencia sobre la usabilidad del botón de pánico y del centro de control
 
+Seguridad de extremo a extremo. El Sprint 4 incorporó autenticación con tokens JWT y autorización por rol (administrador, operador y conductor) en los Web Services. Ahora ninguna operación de la API responde sin un token válido, con excepción de la emisión de tokens y la verificación del conductor, y cada rol accede solo a las operaciones que le corresponden.
+
+Acceso diferenciado por actor. El conductor ingresa con su código de empleado y recibe un token, mientras que la empresa ingresa con usuario y contraseña. Esta separación respeta la forma de trabajo de cada usuario: el conductor necesita un acceso rápido, y la central necesita un acceso con más garantías.
+
+Defensa en dos capas. La aplicación web restringe la navegación según el rol, y el backend vuelve a verificar cada petición. Esto evita que la seguridad dependa solo de la interfaz, ya que ocultar una pantalla no impide invocar el servicio.
+
+Despliegue reproducible y sin secretos en el repositorio. El secreto de firma de los tokens y las credenciales de la base de datos se configuran por variables de entorno, y la aplicación se niega a iniciar si falta el secreto. Además, se documentó el despliegue completo en Azure y Firebase, con las lecciones aprendidas sobre CORS y la configuración de variables, lo que permite que cualquier integrante lo repita.
+
+Experiencia de sesión consistente. El interceptor de peticiones adjunta el token automáticamente y cierra la sesión cuando vence, lo que evita pantallas con datos que ya no se pueden consultar.
+
+Trabajo colaborativo transversal. La seguridad atravesó todos los bounded contexts, y el equipo la integró mediante aspectos coordinados, GitFlow y Pull Requests, manteniendo el historial ordenado y trazable.
+
 **Recomendaciones**
 
 Se recomienda priorizar una experiencia de uso sencilla y rápida, especialmente en funcionalidades destinadas a situaciones de emergencia, evitando procesos complejos que puedan dificultar su utilización por parte del conductor.
@@ -4391,11 +4803,19 @@ Comunicación en tiempo real. Las alertas y la posición de las unidades hoy se 
 
 Reemplazar la Fake API por los Web Services reales y documentarlos con OpenAPI, ya que json-server no valida datos ni ofrece seguridad.
 
-Autenticación real. Hoy el ingreso se valida solo con el código de empleado; conviene usar tokens y control de permisos por rol (conductor y empresa).
-
-Autenticación y permisos reales. Los endpoints hoy no exigen credenciales. Conviene implementar tokens y control de permisos por rol (conductor y empresa), como contemplan TS07 y TS13 del Product Backlog.
-
 Comunicación en tiempo real. Las alertas y las posiciones se consultan por solicitud. Para que la central reaccione a tiempo se necesita un mecanismo como WebSockets o actualización periódica.
+
+Gestión de la vigencia de las sesiones. Hoy el token dura 8 horas y, al vencer, el usuario debe ingresar de nuevo. Conviene evaluar un mecanismo de renovación para no interrumpir un turno en curso.
+
+Protección contra intentos repetidos. Se recomienda limitar los intentos fallidos de inicio de sesión y registrar los accesos, para detectar el uso indebido de credenciales.
+
+Gestión de secretos. Para un entorno real, se recomienda guardar el secreto de firma y las credenciales en un servicio de gestión de secretos, como Azure Key Vault, y rotarlos periódicamente.
+
+Credenciales de los datos de ejemplo. Los usuarios de ejemplo tienen contraseñas conocidas, por lo que deben desactivarse o reemplazarse antes de operar con usuarios reales.
+
+Pruebas automatizadas y despliegue continuo. Los casos de autorización se verificaron de forma manual. Se recomienda automatizarlos y publicar los cambios mediante un flujo de integración continua.
+
+Servicios pendientes y comunicación en tiempo real. Quedan por implementar las Technical Stories de ocupación (TS09), baja lógica (TS11) y métricas (TS12), y un mecanismo de actualización en tiempo real, como WebSockets, para que la central reaccione a las alertas y a las posiciones sin consultarlas.
 
 ---
 
@@ -4471,6 +4891,4 @@ Se presenta el desglose tecnico de las historias seleccionadas para esta iteraci
 <center>Captura o Evidencia del Diseño de Interfaces - Figma</center><br>
 
 ![Diseño UX/UI](docs/assets/Cap5/figmaWireframesMockups.png)
-
-
 
